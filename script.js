@@ -5,7 +5,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
   const SITE_URL = "https://akdirazan.com";
   const STORAGE_KEY = "razan_lang";
-  const IS_KIWI_PENDING = KIWI_COLLECTE_URL === "#kiwi-collecte-pending";
+  const QR_DISMISSED_KEY = "razan_qr_dismissed";
+  const QR_POPUP_DELAY_MS = 3000;
 
   const TRANSLATIONS = {
     en: {
@@ -24,6 +25,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         "Hello Humanity, please read baby Razan Akdi's verified medical appeal (SMA Type 1) and help share her voice: " +
         SITE_URL,
       copiedLabel: "Link Copied!",
+      copiedShortLabel: "Copied!",
       copiedToastPrefix: "Link copied:",
       copyFallbackPrefix: "Please copy:",
 
@@ -41,9 +43,6 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           "My name is Razan Akdi. I was born on October 22, 2026, in Morocco. This is my voice asking for help in a race against time.",
         primaryCta: "Support My Campaign on Kiwi Collecte",
         secondaryCta: "View Medical Records",
-        ctaStatusNote: IS_KIWI_PENDING
-          ? "Official Kiwi Collecte link is being finalized by Razan's parents. Tap the button above for status or to help share her appeal now."
-          : "Official Kiwi Collecte link is live and currently undergoing Kiwi Collecte's standard 48-hour review before donations open.",
         heroCaption:
           "AI-generated representation chosen to protect Razan's privacy from trend hunters.",
         factDobLabel: "Date of Birth",
@@ -58,7 +57,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         voiceQuote:
           "With SMA Type 1, time is muscle, strength, and breath. Because my doctors caught my diagnosis early, starting treatment right away can make a life-changing difference.",
         voiceP3:
-          "My family is doing everything within their strength, and we are sharing my verified records openly so you can see the truth behind this plea. Whether you contribute once our official Kiwi Collecte page opens, or share my story with someone who can help today, you are giving me precious time.",
+          "My family is doing everything within their strength, and we are sharing my verified records openly so you can see the truth behind this plea. Whether you contribute on our official Kiwi Collecte page, or share my story with someone who can help today, you are giving me precious time.",
         treatmentKicker: "Treatment & Urgent Needs",
         treatmentHeading: "Documented care plan from Tangier, December 2026",
         treatmentIntro:
@@ -97,15 +96,19 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         footerNote:
           "Published with dignity and privacy: an AI-generated representation is used instead of personal photos to protect Razan's privacy; barcodes, dossier IDs, and private phone numbers are obscured on all medical documents. Shared strictly for humanitarian transparency and not as medical advice.",
         stickyCta: "Support on Kiwi Collecte",
-        modalBadge: "48-Hour Platform Review",
-        modalTitle: "Official Kiwi Collecte campaign link is live",
-        modalSubtext:
-          "Thank you for standing with baby Razan. While the 48-hour review completes, sharing her page on WhatsApp is one of the fastest ways to help her reach compassionate hearts.",
-        modalCopyBtn: "Copy akdirazan.com Link",
+        qrTitle: "Scan or Share Razan's Official QR Code",
+        qrCaption:
+          "Scan with your camera or share this verified Kiwi Collecte QR code to support baby Razan directly.",
+        qrDonateBtn: "Donate on Kiwi Collecte",
+        qrCopyBtn: "Copy Campaign Link",
+        qrDownloadBtn: "Download QR",
         lbHint: "Tap image or press + / − to zoom · Swipe or use arrow keys to browse documents"
       },
 
       html: {
+        ctaStatusNote:
+          'Official campaign approved &amp; live on Kiwi Collecte &mdash; Goal: <strong><bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi></strong>. Opens securely in a new tab.',
+        qrBadge: 'Live Campaign &middot; <bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi>',
         factDiagValue: '<bdi dir="ltr">SMA Type 1</bdi>',
         voiceP1:
           'In December 2026, genetic testing in Morocco confirmed that I have <strong>Spinal Muscular Atrophy (<bdi dir="ltr">SMA Type 1</bdi>)</strong> &mdash; a rare, severe genetic neuromuscular condition caused by a homozygous deletion of exon 7 in the <em><bdi dir="ltr">SMN1</bdi></em> gene, with two copies of <em><bdi dir="ltr">SMN2</bdi></em>. Without enough of the vital SMN protein, the specialized nerve cells in my spinal cord that control movement, swallowing, and breathing gradually weaken and cannot regenerate once lost.',
@@ -136,9 +139,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         supportCopy:
           'Even if you cannot contribute financially right now, sharing <strong><bdi dir="ltr">akdirazan.com</bdi></strong> with one friend, family group, or community can connect Razan with someone who can help her begin treatment in time.',
         footerMeta:
-          'Born October 22, 2026 &middot; Morocco &middot; <a href="https://akdirazan.com" dir="ltr">https://akdirazan.com</a>',
-        modalDesc:
-          'Baby Razan\'s official campaign page (<a href="https://www.kiwicollecte.ma/--gpr43c" target="_blank" rel="noopener noreferrer" dir="ltr">kiwicollecte.ma/--gpr43c</a>) is live and currently undergoing <strong>Kiwi Collecte\'s standard 48-hour review</strong> before donations open.'
+          'Born October 22, 2026 &middot; Morocco &middot; <a href="https://akdirazan.com" dir="ltr">https://akdirazan.com</a>'
       },
 
       aria: {
@@ -150,7 +151,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         privacyBannerAria: "Document privacy redaction notice",
         stickyBarAria: "Quick campaign actions",
         whatsappAria: "Share Razan Akdi's appeal on WhatsApp",
-        modalCloseAria: "Close notice",
+        qrCloseAria: "Close QR notification",
         lbToolbarAria: "Document zoom and navigation controls",
         lbZoomOut: "Zoom out",
         lbZoomIn: "Zoom in",
@@ -163,6 +164,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       title: {
         whatsappBtn: "Share on WhatsApp",
+        qrCloseTitle: "Close",
         lbZoomOut: "Zoom out (-)",
         lbZoomIn: "Zoom in (+)",
         lbZoomReset: "Reset zoom (0)",
@@ -171,7 +173,9 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       alt: {
         heroImageAlt:
-          "AI-generated representation of a baby resting calmly on a patterned blanket with a parent's hand resting gently on her shoulder, inscribed: I don't want this campaign to affect me emotionally; that is why I want this AI-generated image to represent me — Baby Razan Akdi, Campaign for SMA Treatment"
+          "AI-generated representation of a baby resting calmly on a patterned blanket with a parent's hand resting gently on her shoulder, inscribed: I don't want this campaign to affect me emotionally; that is why I want this AI-generated image to represent me — Baby Razan Akdi, Campaign for SMA Treatment",
+        qrImgAlt:
+          "Official Kiwi Collecte QR code for baby Razan Akdi's SMA Type 1 treatment campaign linking to https://www.kiwicollecte.ma/--gpr43c"
       },
 
       docs: [
@@ -293,6 +297,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         SITE_URL +
         "/?lang=ar",
       copiedLabel: "تم نسخ الرابط!",
+      copiedShortLabel: "تم النسخ!",
       copiedToastPrefix: "تم نسخ الرابط:",
       copyFallbackPrefix: "يرجى نسخ الرابط:",
 
@@ -310,9 +315,6 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           "اسمي رزان أكدي. وُلدتُ في 22 أكتوبر 2026 بالمغرب. هذا صوتي يناديكم طلباً للمساعدة في سباق مع الزمن.",
         primaryCta: "ادعم حملتي على Kiwi Collecte",
         secondaryCta: "تصفّح الوثائق الطبية",
-        ctaStatusNote: IS_KIWI_PENDING
-          ? "يقوم والدا رزان حالياً بإتمام الرابط الرسمي لحملة Kiwi Collecte. اضغطوا لمعرفة المستجدات أو لمشاركة ندائها اليوم."
-          : "الرابط الرسمي لحملة Kiwi Collecte متاح الآن، ويخضع حالياً للمراجعة القياسية للمنصة لمدة 48 ساعة قبل فتح باب التبرعات.",
         heroCaption:
           "صورة تمثيلية مولّدة بالذكاء الاصطناعي لحماية خصوصية رزان من مستغلّي الترند.",
         factDobLabel: "تاريخ الميلاد",
@@ -327,7 +329,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         voiceQuote:
           "مع ضمور العضلات الشوكي من النوع الأول، كل يوم يمر يعني قوةً وحركةً ونفَساً. وبفضل اكتشاف الأطباء للتشخيص مبكراً، فإن البدء الفوري بالعلاج قادر على تغيير مجرى حياتي بالكامل.",
         voiceP3:
-          "تبذل أسرتي كل ما في وسعها، ونحن نشارك وثائقي الطبية الموثّقة بكل شفافية لتتأكدوا بأنفسكم من حقيقة هذا النداء. سواء ساهمتم عند فتح باب التبرعات على صفحة Kiwi Collecte الرسمية، أو شاركتم قصتي مع من يستطيع المساعدة اليوم، فأنتم تمنحونني وقتاً ثميناً للحياة.",
+          "تبذل أسرتي كل ما في وسعها، ونحن نشارك وثائقي الطبية الموثّقة بكل شفافية لتتأكدوا بأنفسكم من حقيقة هذا النداء. سواء ساهمتم عبر صفحتنا الرسمية على Kiwi Collecte، أو شاركتم قصتي مع من يستطيع المساعدة اليوم، فأنتم تمنحونني وقتاً ثميناً للحياة.",
         treatmentKicker: "العلاج والاحتياجات العاجلة",
         treatmentHeading: "خطة الرعاية الموثّقة في طنجة — ديسمبر 2026",
         treatmentIntro:
@@ -366,15 +368,19 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         footerNote:
           "نُشرت هذه الصفحة بكرامة وخصوصية: استُخدمت صورة تمثيلية مولّدة بالذكاء الاصطناعي بدل الصور الشخصية لحماية خصوصية رزان؛ كما جرى إخفاء الرموز الشريطية وأرقام الملفات وأرقام الهواتف الخاصة في جميع الوثائق الطبية. تُعرض هذه السجلات للشفافية الإنسانية فقط ولا تُغني عن الاستشارة الطبية.",
         stickyCta: "ادعم رزان على Kiwi Collecte",
-        modalBadge: "مراجعة المنصة خلال 48 ساعة",
-        modalTitle: "الرابط الرسمي لحملة Kiwi Collecte متاح الآن",
-        modalSubtext:
-          "شكراً لوقوفكم بجانب الرضيعة رزان. وخلال فترة المراجعة القياسية، تبقى مشاركة صفحتها عبر واتساب من أسرع السبل لإيصال ندائها إلى أهل الخير.",
-        modalCopyBtn: "نسخ رابط akdirazan.com",
+        qrTitle: "امسحوا أو شاركوا رمز الحملة الرسمي لرزان",
+        qrCaption:
+          "امسحوا الرمز بكاميرا الهاتف أو شاركوه مع أحبّائكم لدعم الرضيعة رزان مباشرة على Kiwi Collecte.",
+        qrDonateBtn: "تبرّع الآن على Kiwi Collecte",
+        qrCopyBtn: "نسخ رابط الحملة",
+        qrDownloadBtn: "تحميل الرمز",
         lbHint: "اضغطوا على الصورة أو استخدموا + / − للتكبير · اسحبوا أو استخدموا الأسهم للتنقّل بين الوثائق"
       },
 
       html: {
+        ctaStatusNote:
+          'الحملة الرسمية معتمدة ومفتوحة الآن للتبرع على <bdi class="ltr-isolate" dir="ltr">Kiwi Collecte</bdi> &mdash; الهدف: <strong><bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi></strong>. يُفتح الرابط بأمان في نافذة جديدة.',
+        qrBadge: 'الحملة مفتوحة الآن &middot; <bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi>',
         factDiagValue: 'ضمور العضلات الشوكي <bdi class="ltr-isolate" dir="ltr">(SMA Type 1)</bdi>',
         voiceP1:
           'في ديسمبر 2026، أكّدت الفحوصات الجينية بالمغرب إصابتي بمرض <strong>ضمور العضلات الشوكي من النوع الأول <bdi class="ltr-isolate" dir="ltr">(SMA Type 1)</bdi></strong> &mdash; وهو مرض وراثي عصبي عضلي نادر وشديد ناتج عن حذف متماثل الزيجوت للإكسون 7 في جين <em><bdi class="ltr-isolate" dir="ltr">SMN1</bdi></em> <bdi class="ltr-isolate" dir="ltr">(0+0)</bdi>، مع وجود نسختين من جين <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em> <bdi class="ltr-isolate" dir="ltr">(1+1)</bdi>. ومن دون كمية كافية من بروتين <bdi class="ltr-isolate" dir="ltr">SMN</bdi> الحيوي، تضعف الخلايا العصبية الحركية المسؤولة عن الحركة والبلع والتنفّس تدريجياً ولا يمكن تعويض ما يُفقد منها.',
@@ -405,9 +411,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         supportCopy:
           'حتى وإن لم تتمكنوا من المساهمة المالية حالياً، فإن مشاركة <strong><bdi dir="ltr">akdirazan.com</bdi></strong> مع صديق أو مجموعة عائلية أو مجتمع قد توصل صوت رزان إلى من يستطيع مساعدتها على بدء العلاج في الوقت المناسب.',
         footerMeta:
-          'مواليد 22 أكتوبر 2026 &middot; المغرب &middot; <a href="https://akdirazan.com/?lang=ar" dir="ltr">https://akdirazan.com</a>',
-        modalDesc:
-          'صفحة الحملة الرسمية للرضيعة رزان (<a href="https://www.kiwicollecte.ma/--gpr43c" target="_blank" rel="noopener noreferrer" dir="ltr">kiwicollecte.ma/--gpr43c</a>) متاحة الآن وتخضع حالياً <strong>للمراجعة القياسية لمنصة Kiwi Collecte لمدة 48 ساعة</strong> قبل فتح باب التبرعات.'
+          'مواليد 22 أكتوبر 2026 &middot; المغرب &middot; <a href="https://akdirazan.com/?lang=ar" dir="ltr">https://akdirazan.com</a>'
       },
 
       aria: {
@@ -419,7 +423,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         privacyBannerAria: "تنويه حماية الخصوصية في الوثائق الطبية",
         stickyBarAria: "إجراءات سريعة لدعم الحملة",
         whatsappAria: "مشاركة نداء الرضيعة رزان أكدي عبر واتساب",
-        modalCloseAria: "إغلاق النافذة",
+        qrCloseAria: "إغلاق إشعار رمز الاستجابة السريعة",
         lbToolbarAria: "أدوات تكبير الوثيقة والتنقّل بينها",
         lbZoomOut: "تصغير",
         lbZoomIn: "تكبير",
@@ -432,6 +436,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       title: {
         whatsappBtn: "مشاركة عبر واتساب",
+        qrCloseTitle: "إغلاق",
         lbZoomOut: "تصغير (-)",
         lbZoomIn: "تكبير (+)",
         lbZoomReset: "إعادة الضبط (0)",
@@ -440,7 +445,9 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       alt: {
         heroImageAlt:
-          "صورة تمثيلية مولّدة بالذكاء الاصطناعي لرضيعة مستلقية بهدوء مع يد أحد والديها برفق على كتفها، اختيرت لتمثيل الرضيعة رزان أكدي وحماية خصوصيتها خلال حملة علاج ضمور العضلات الشوكي"
+          "صورة تمثيلية مولّدة بالذكاء الاصطناعي لرضيعة مستلقية بهدوء مع يد أحد والديها برفق على كتفها، اختيرت لتمثيل الرضيعة رزان أكدي وحماية خصوصيتها خلال حملة علاج ضمور العضلات الشوكي",
+        qrImgAlt:
+          "رمز الاستجابة السريعة الرسمي لحملة الرضيعة رزان أكدي على Kiwi Collecte المؤدي إلى https://www.kiwicollecte.ma/--gpr43c"
       },
 
       docs: [
@@ -655,44 +662,69 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
   }
 
   /* ========================================================================
-     1. Kiwi Collecte CTA Wiring & Fallback Modal
+     1. Live Kiwi Collecte CTA Wiring & 3-Second Floating QR Popup
      ======================================================================== */
-  const kiwiModal = document.getElementById("kiwi-modal");
-  const kiwiCloseBtn = kiwiModal ? kiwiModal.querySelector("[data-modal-close]") : null;
-  const kiwiCtas = document.querySelectorAll("[data-kiwi-cta]");
-
-  kiwiCtas.forEach(function (cta) {
+  document.querySelectorAll("[data-kiwi-cta]").forEach(function (cta) {
     cta.setAttribute("href", KIWI_COLLECTE_URL);
-
-    if (IS_KIWI_PENDING) {
-      cta.removeAttribute("target");
-      cta.removeAttribute("rel");
-      cta.addEventListener("click", function (event) {
-        if (cta.getAttribute("href") === "#kiwi-collecte-pending") {
-          event.preventDefault();
-          if (kiwiModal) {
-            openOverlay(kiwiModal, kiwiCloseBtn);
-          }
-        }
-      });
-    } else {
-      cta.setAttribute("target", "_blank");
-      cta.setAttribute("rel", "noopener noreferrer");
-    }
+    cta.setAttribute("target", "_blank");
+    cta.setAttribute("rel", "noopener noreferrer");
   });
 
-  if (kiwiModal) {
-    if (kiwiCloseBtn) {
-      kiwiCloseBtn.addEventListener("click", function () {
-        closeOverlay(kiwiModal);
-      });
+  const qrPopup = document.getElementById("qr-popup");
+  const qrPopupClose = document.getElementById("qr-popup-close");
+
+  function isQrDismissed() {
+    try {
+      return window.sessionStorage.getItem(QR_DISMISSED_KEY) === "1";
+    } catch (_err) {
+      return false;
+    }
+  }
+
+  function markQrDismissed() {
+    try {
+      window.sessionStorage.setItem(QR_DISMISSED_KEY, "1");
+    } catch (_err) {
+      // Ignore storage errors
+    }
+  }
+
+  function openQrPopup() {
+    if (!qrPopup || isQrDismissed()) return;
+    qrPopup.hidden = false;
+    qrPopup.setAttribute("aria-hidden", "false");
+    window.requestAnimationFrame(function () {
+      qrPopup.classList.add("is-open");
+    });
+  }
+
+  function dismissQrPopup() {
+    if (!qrPopup || qrPopup.hidden) return;
+    markQrDismissed();
+    qrPopup.classList.remove("is-open");
+    qrPopup.setAttribute("aria-hidden", "true");
+    window.setTimeout(function () {
+      if (qrPopup.getAttribute("aria-hidden") === "true") {
+        qrPopup.hidden = true;
+      }
+    }, 260);
+  }
+
+  if (qrPopup) {
+    if (qrPopupClose) {
+      qrPopupClose.addEventListener("click", dismissQrPopup);
     }
 
-    kiwiModal.addEventListener("click", function (event) {
-      if (event.target === kiwiModal) {
-        closeOverlay(kiwiModal);
-      }
-    });
+    const scheduleQrPopup = function () {
+      if (isQrDismissed()) return;
+      window.setTimeout(openQrPopup, QR_POPUP_DELAY_MS);
+    };
+
+    if (document.readyState === "complete") {
+      scheduleQrPopup();
+    } else {
+      window.addEventListener("load", scheduleQrPopup, { once: true });
+    }
   }
 
   /* ========================================================================
@@ -775,6 +807,45 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         markCopied();
       } else {
         showToast(dict.copyFallbackPrefix, targetUrl);
+      }
+    });
+  });
+
+  // Copy official Kiwi Collecte campaign URL inside the floating QR popup
+  document.querySelectorAll("[data-copy-campaign]").forEach(function (btn) {
+    const labelEl = btn.querySelector("[data-copy-campaign-label]");
+    let resetTimer = null;
+
+    function markCampaignCopied() {
+      const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      if (labelEl) {
+        labelEl.textContent = dict.copiedShortLabel;
+        window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(function () {
+          const activeDict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+          labelEl.textContent = activeDict.text.qrCopyBtn;
+        }, 2200);
+      }
+      showToast(dict.copiedToastPrefix, KIWI_COLLECTE_URL);
+    }
+
+    btn.addEventListener("click", function () {
+      const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard
+          .writeText(KIWI_COLLECTE_URL)
+          .then(markCampaignCopied)
+          .catch(function () {
+            if (fallbackCopyText(KIWI_COLLECTE_URL)) {
+              markCampaignCopied();
+            } else {
+              showToast(dict.copyFallbackPrefix, KIWI_COLLECTE_URL);
+            }
+          });
+      } else if (fallbackCopyText(KIWI_COLLECTE_URL)) {
+        markCampaignCopied();
+      } else {
+        showToast(dict.copyFallbackPrefix, KIWI_COLLECTE_URL);
       }
     });
   });
@@ -1165,17 +1236,9 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
   applyLanguage(resolveInitialLang(), { persist: false, updateUrl: false });
 
   /* ========================================================================
-     5. Global Keyboard Shortcuts for Modals & Lightbox
+     5. Global Keyboard Shortcuts for Lightbox & QR Notification Popup
      ======================================================================== */
   document.addEventListener("keydown", function (event) {
-    if (kiwiModal && !kiwiModal.hidden) {
-      if (event.key === "Escape") {
-        event.preventDefault();
-        closeOverlay(kiwiModal);
-      }
-      return;
-    }
-
     if (lightbox && !lightbox.hidden) {
       const isRtl = currentLang === "ar";
       if (event.key === "Escape") {
@@ -1204,6 +1267,12 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         zoomIndex = 0;
         applyZoom();
       }
+      return;
+    }
+
+    if (qrPopup && !qrPopup.hidden && event.key === "Escape") {
+      event.preventDefault();
+      dismissQrPopup();
     }
   });
 
