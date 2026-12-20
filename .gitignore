@@ -1,0 +1,20 @@
+# Exclude local/draft images and double-extension duplicates
+*AI-generated*
+*represent me*
+*.jpg.jpeg
+*.jpeg
+*.psd
+*.bak
+draft-*
+tmp-*
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local Vercel metadata & environment secrets
+.vercel
+.env
+.env.*

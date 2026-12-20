@@ -1,17 +1,596 @@
-const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
+const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
 (function () {
   "use strict";
 
   const SITE_URL = "https://akdirazan.com";
-  const WHATSAPP_MESSAGE =
-    "Hello Humanity, please read baby Razan Akdi's verified medical appeal (SMA Type 1) and help share her voice: " +
-    SITE_URL;
-  const WHATSAPP_URL = "https://wa.me/?text=" + encodeURIComponent(WHATSAPP_MESSAGE);
+  const STORAGE_KEY = "razan_lang";
   const IS_KIWI_PENDING = KIWI_COLLECTE_URL === "#kiwi-collecte-pending";
 
+  const TRANSLATIONS = {
+    en: {
+      pageTitle: "Hello Humanity, — Support Baby Razan Akdi (SMA Type 1)",
+      metaDescription:
+        "My name is Razan Akdi. Born October 22, 2026 in Morocco and diagnosed with Spinal Muscular Atrophy (SMA) Type 1. Read my story, inspect verified medical records, and help in a race against time.",
+      ogTitle: "Hello Humanity, — Support Baby Razan Akdi (SMA Type 1)",
+      ogDescription:
+        "My name is Razan Akdi. Born October 22, 2026 in Morocco and diagnosed with SMA Type 1. View verified medical records and support my urgent treatment campaign.",
+      ogLocale: "en_US",
+      twitterTitle: "Hello Humanity, — Support Baby Razan Akdi (SMA Type 1)",
+      twitterDescription:
+        "Born October 22, 2026 in Morocco and diagnosed with SMA Type 1. Read Razan's voice, inspect verified medical documentation, and share her campaign.",
+      shareUrl: SITE_URL,
+      whatsappMessage:
+        "Hello Humanity, please read baby Razan Akdi's verified medical appeal (SMA Type 1) and help share her voice: " +
+        SITE_URL,
+      copiedLabel: "Link Copied!",
+      copiedToastPrefix: "Link copied:",
+      copyFallbackPrefix: "Please copy:",
+
+      text: {
+        skipLink: "Skip to main content",
+        brandName: "Razan Akdi",
+        navVoice: "My Voice",
+        navTreatment: "Treatment",
+        navDocuments: "Documents",
+        navSupport: "Share & Support",
+        headerCta: "Support Campaign",
+        heroEyebrow: "Verified Humanitarian Appeal · Morocco",
+        heroTitle: "Hello Humanity,",
+        heroSubtitle:
+          "My name is Razan Akdi. I was born on October 22, 2026, in Morocco. This is my voice asking for help in a race against time.",
+        primaryCta: "Support My Campaign on Kiwi Collecte",
+        secondaryCta: "View Medical Records",
+        ctaStatusNote: IS_KIWI_PENDING
+          ? "Official Kiwi Collecte link is being finalized by Razan's parents. Tap the button above for status or to help share her appeal now."
+          : "Official Kiwi Collecte link is live and currently undergoing Kiwi Collecte's standard 48-hour review before donations open.",
+        heroCaption:
+          "AI-generated representation chosen to protect Razan's privacy from trend hunters.",
+        factDobLabel: "Date of Birth",
+        factDobValue: "October 22, 2026",
+        factDiagLabel: "Confirmed Diagnosis",
+        factCareLabel: "Documented Care",
+        factCareValue: "Tangier, Casablanca & Tetouan",
+        voiceKicker: "My Voice",
+        voiceHeading: "Too small to speak, yet fighting every single day",
+        voiceLead:
+          "I am only a few weeks old. I cannot yet hold up my head on my own, nor can I tell you with words how deeply I want to grow, smile, breathe easily, and discover this world in my parents' arms.",
+        voiceQuote:
+          "With SMA Type 1, time is muscle, strength, and breath. Because my doctors caught my diagnosis early, starting treatment right away can make a life-changing difference.",
+        voiceP3:
+          "My family is doing everything within their strength, and we are sharing my verified records openly so you can see the truth behind this plea. Whether you contribute once our official Kiwi Collecte page opens, or share my story with someone who can help today, you are giving me precious time.",
+        treatmentKicker: "Treatment & Urgent Needs",
+        treatmentHeading: "Documented care plan from Tangier, December 2026",
+        treatmentIntro:
+          "Based on Razan's December 2026 medical documentation at the Mother and Child Hospital (CHU Tanger-Tétouan-Al Hoceima), her care requires immediate access to targeted therapy alongside coordinated specialist follow-up.",
+        therapyBadge: "Urgent Priority · Prescribed Dec 14, 2026",
+        specWeightLabel: "Documented Weight",
+        specDosageLabel: "Prescribed Dosage",
+        specSupplyLabel: "Supply & Continuity",
+        specGeneticsLabel: "Genetic Confirmation",
+        specFollowupLabel: "Biological Follow-Up",
+        specCenterLabel: "Prescribing Center",
+        specCenterVal: "Pediatric Service, CHU Tanger-Tétouan-Al Hoceima",
+        careHeading: "Multidisciplinary Care Plan",
+        care1Title: "Motor Physiotherapy",
+        care2Title: "Orthopedics",
+        care2Desc:
+          "Early skeletal and spinal monitoring to support healthy alignment and prevent contractures as Razan grows.",
+        care3Title: "Neuropediatrics",
+        care3Desc:
+          "Specialized pediatric neurology oversight to track motor milestones, dosage adjustments by weight, and treatment response.",
+        care4Title: "Clinical Nutrition",
+        care4Desc:
+          "Tailored infant nutritional guidance to ensure safe feeding, adequate caloric intake, and steady healthy weight gain.",
+        docsKicker: "Verified Medical Documents",
+        docsHeading: "Open documentation for full trust",
+        docsIntro:
+          "Every claim on this page is backed by official laboratory analyses, hospital prescriptions, and clinical records issued in Morocco in December 2026. Tap any document to inspect it full-screen and zoom in.",
+        docZoomPill: "Verified Document · Tap to Zoom",
+        supportKicker: "Share & Support",
+        supportHeading: "Every share carries Razan's voice further",
+        shareDivider: "Help spread Razan's voice today",
+        whatsappBtn: "Share on WhatsApp",
+        copyLinkBtn: "Copy Link",
+        directLinkLabel: "Direct link:",
+        footerTitle: "Hello Humanity — For Baby Razan Akdi",
+        footerNote:
+          "Published with dignity and privacy: an AI-generated representation is used instead of personal photos to protect Razan's privacy; barcodes, dossier IDs, and private phone numbers are obscured on all medical documents. Shared strictly for humanitarian transparency and not as medical advice.",
+        stickyCta: "Support on Kiwi Collecte",
+        modalBadge: "48-Hour Platform Review",
+        modalTitle: "Official Kiwi Collecte campaign link is live",
+        modalSubtext:
+          "Thank you for standing with baby Razan. While the 48-hour review completes, sharing her page on WhatsApp is one of the fastest ways to help her reach compassionate hearts.",
+        modalCopyBtn: "Copy akdirazan.com Link",
+        lbHint: "Tap image or press + / − to zoom · Swipe or use arrow keys to browse documents"
+      },
+
+      html: {
+        factDiagValue: '<bdi dir="ltr">SMA Type 1</bdi>',
+        voiceP1:
+          'In December 2026, genetic testing in Morocco confirmed that I have <strong>Spinal Muscular Atrophy (<bdi dir="ltr">SMA Type 1</bdi>)</strong> &mdash; a rare, severe genetic neuromuscular condition caused by a homozygous deletion of exon 7 in the <em><bdi dir="ltr">SMN1</bdi></em> gene, with two copies of <em><bdi dir="ltr">SMN2</bdi></em>. Without enough of the vital SMN protein, the specialized nerve cells in my spinal cord that control movement, swallowing, and breathing gradually weaken and cannot regenerate once lost.',
+        voiceP2:
+          'Early medical intervention matters more than anything. Every week that passes without disease-modifying therapy risks irreversible loss of motor neurons. My pediatricians in Tangier have written explicitly on my file that treatment is <strong>urgent to initiate given my early diagnosis and <bdi dir="ltr">SMA Type 1</bdi></strong>.',
+        voiceSignoff:
+          "With gratitude and hope,<br><strong>Razan Akdi</strong> <span>&mdash; spoken through my parents, Morocco</span>",
+        therapyTitle: 'Risdiplam (<bdi dir="ltr">Evrysdi</bdi>) Oral Solution',
+        therapySummary:
+          'A daily oral disease-modifying syrup designed to help the body produce more functional SMN protein from the backup <em><bdi dir="ltr">SMN2</bdi></em> gene, supporting motor neuron survival in infants with <bdi dir="ltr">SMA Type 1</bdi>.',
+        specWeightVal: '<bdi dir="ltr">4.2 kg</bdi> (Dec 2026, ~2 months old)',
+        specDosageVal:
+          '<bdi dir="ltr">0.2 mg/kg/day</bdi> &mdash; <bdi dir="ltr">0.83 mg (1.1 mL)</bdi> daily',
+        specSupplyVal:
+          '~64 doses per bottle at <bdi dir="ltr">4.2 kg</bdi>; renewable ongoing treatment',
+        specGeneticsVal:
+          '<bdi dir="ltr">SMN1</bdi> exon 7 deletion (<bdi dir="ltr">0+0</bdi>) &middot; 2 copies <bdi dir="ltr">SMN2 (1+1)</bdi>',
+        specFollowupVal:
+          'Routine <bdi dir="ltr">CPK</bdi> &amp; liver transaminases monitoring (baseline <bdi dir="ltr">CK: 166 UI/L</bdi>)',
+        careIntro:
+          'Alongside Risdiplam (<bdi dir="ltr">Evrysdi</bdi>), Razan\'s official Long-Term Illness (<bdi dir="ltr">ALD</bdi>) dossier outlines four essential specialist pillars to protect her mobility, posture, breathing, and growth:',
+        care1Desc:
+          "Gentle respiratory and motor rehabilitation (<em>kinésithérapie motrice</em>) to maintain joint flexibility, chest mobility, and emerging strength.",
+        disclaimerText:
+          "<strong>Transparency Disclaimer:</strong> The medical summaries and clinical records presented on this page are shared solely for humanitarian verification and donor transparency. They are not intended as, and do not replace, professional medical advice, diagnosis, or clinical treatment guidance from qualified healthcare professionals.",
+        privacyBannerCopy:
+          "<strong>Privacy &amp; Verification Notice:</strong> Barcodes, patient dossier/reference IDs, and private phone numbers are obscured for privacy, while institutional credentials, dates, physician signatures and stamps, and medical diagnoses remain fully visible for verification.",
+        supportCopy:
+          'Even if you cannot contribute financially right now, sharing <strong><bdi dir="ltr">akdirazan.com</bdi></strong> with one friend, family group, or community can connect Razan with someone who can help her begin treatment in time.',
+        footerMeta:
+          'Born October 22, 2026 &middot; Morocco &middot; <a href="https://akdirazan.com" dir="ltr">https://akdirazan.com</a>',
+        modalDesc:
+          'Baby Razan\'s official campaign page (<a href="https://www.kiwicollecte.ma/--gpr43c" target="_blank" rel="noopener noreferrer" dir="ltr">kiwicollecte.ma/--gpr43c</a>) is live and currently undergoing <strong>Kiwi Collecte\'s standard 48-hour review</strong> before donations open.'
+      },
+
+      aria: {
+        brandAria: "Razan Akdi humanitarian appeal home",
+        navAria: "Primary navigation",
+        langSwitcherAria: "Language switcher",
+        heroFactsAria: "Verified key medical facts",
+        disclaimerAria: "Medical transparency disclaimer",
+        privacyBannerAria: "Document privacy redaction notice",
+        stickyBarAria: "Quick campaign actions",
+        whatsappAria: "Share Razan Akdi's appeal on WhatsApp",
+        modalCloseAria: "Close notice",
+        lbToolbarAria: "Document zoom and navigation controls",
+        lbZoomOut: "Zoom out",
+        lbZoomIn: "Zoom in",
+        lbZoomReset: "Reset zoom",
+        lbClose: "Close document viewer",
+        lbPrev: "Previous medical document",
+        lbNext: "Next medical document",
+        lbViewportAria: "Zoomable medical document viewport. Click image to toggle zoom."
+      },
+
+      title: {
+        whatsappBtn: "Share on WhatsApp",
+        lbZoomOut: "Zoom out (-)",
+        lbZoomIn: "Zoom in (+)",
+        lbZoomReset: "Reset zoom (0)",
+        lbClose: "Close (Esc)"
+      },
+
+      alt: {
+        heroImageAlt:
+          "AI-generated representation of a baby resting calmly on a patterned blanket with a parent's hand resting gently on her shoulder, inscribed: I don't want this campaign to affect me emotionally; that is why I want this AI-generated image to represent me — Baby Razan Akdi, Campaign for SMA Treatment"
+      },
+
+      docs: [
+        {
+          tag: "Genetic Test",
+          date: "Dec 9, 2026",
+          cardTitle: "National Genetic Confirmation (Casablanca)",
+          org: "Laboratoire National Mohammed VI · Pr. Ilham Ratbi",
+          descHtml:
+            'Confirms homozygous <em><bdi dir="ltr">SMN1</bdi></em> exon 7 deletion (<bdi dir="ltr">0+0</bdi>) and 2 copies of <em><bdi dir="ltr">SMN2</bdi></em> (<bdi dir="ltr">1+1</bdi>) for Razan Akdi (DOB <bdi dir="ltr">22/10/2026</bdi>).',
+          lbTitle: "Genetic Confirmation Report — Casablanca",
+          lbMeta: "Laboratoire National Mohammed VI d'Analyses Médicales · Dec 9, 2026",
+          lbSummary:
+            "Confirmed homozygous deletion of exon 7 of the SMN1 gene (0+0) with 2 copies of SMN2 (1+1), compatible with infantile Spinal Muscular Atrophy. Signed by Pr. Ilham Ratbi, Medical Geneticist.",
+          alt: "Genetic report from Laboratoire National Mohammed VI in Casablanca confirming homozygous SMN1 exon 7 deletion and two SMN2 copies for Razan Akdi, with barcodes and patient ID obscured",
+          ariaLabel: "Inspect full size: Genetic Confirmation Report — Casablanca"
+        },
+        {
+          tag: "Genetic Test",
+          date: "Dec 11, 2026",
+          cardTitle: "Regional Lab Genetic Report (Tétouan)",
+          org: "Laboratoire Al Fidae · Dr. Fidae Benjabbor",
+          descHtml:
+            'Regional laboratory validation confirming SMA genetic mutation (<em><bdi dir="ltr">SMN1</bdi></em> <bdi dir="ltr">0+0</bdi>, <em><bdi dir="ltr">SMN2</bdi></em> <bdi dir="ltr">1+1</bdi>), ordered by Dr. Salma El Ghissassi.',
+          lbTitle: "Regional Laboratory Genetic Report — Tétouan",
+          lbMeta: "Laboratoire Al Fidae d'Analyses Médicales · Dec 11, 2026",
+          lbSummary:
+            "Validated molecular genetics report recording the SMN1 exon 7 homozygous deletion (0+0) and 2 copies of SMN2 (1+1). Prescribed by Dr. Salma El Ghissassi and validated by Dr. Fidae Benjabbor.",
+          alt: "Medical genetics report from Laboratoire Al Fidae in Tetouan confirming infantile spinal muscular atrophy for Bebe Akdi Razan, with barcode and dossier number obscured",
+          ariaLabel: "Inspect full size: Regional Laboratory Genetic Report — Tétouan"
+        },
+        {
+          tag: "ALD Care Plan",
+          date: "Dec 14, 2026",
+          cardTitle: "Long-Term Illness (ALD) Dossier (Tangier)",
+          org: "CHU Tanger Pediatrics · Pr. Kaoutar Khabbache",
+          descHtml:
+            'Details <bdi dir="ltr">SMA Type 1</bdi> clinical findings, <bdi dir="ltr">4.2 kg</bdi> weight, Risdiplam (<bdi dir="ltr">Evrysdi</bdi>) therapy, and 4-pillar specialist care plan.',
+          lbTitle: "Long-Term Illness (ALD) Medical Dossier — Tangier",
+          lbMeta: "Service de Pédiatrie, Tangier · Dec 14, 2026",
+          lbSummary:
+            "Official ALD care dossier documenting SMA Type 1 diagnosis, genetic findings, CPK 166 UI/L, weight 4.2 kg, Risdiplam (Evrysdi) 0.2 mg/kg/day protocol, biological monitoring, and multidisciplinary care (physiotherapy, orthopedics, neuropediatrics, nutrition).",
+          alt: "Official Long-Term Illness ALD medical dossier completed in Tangier on December 14, 2026 documenting SMA Type 1 diagnosis, Risdiplam Evrysdi dosage for 4.2 kg weight, and multidisciplinary care",
+          ariaLabel: "Inspect full size: Long-Term Illness (ALD) Medical Dossier — Tangier"
+        },
+        {
+          tag: "Prescription",
+          date: "Dec 14, 2026",
+          cardTitle: "Risdiplam (Evrysdi) Official Prescription",
+          org: "Hôpital Mère et Enfant, CHU Tanger",
+          descHtml:
+            'Prescribes Risdiplam oral syrup (<bdi dir="ltr">0.2 mg/kg/day</bdi>; <bdi dir="ltr">1.1 mL</bdi> daily for <bdi dir="ltr">4.2 kg</bdi>) as renewable lifelong treatment.',
+          lbTitle: "Risdiplam (Evrysdi) Prescription — Tangier",
+          lbMeta: "Hôpital Mère et Enfant, CHU Tanger · Dec 14, 2026",
+          lbSummary:
+            "Hospital prescription for Akdi Razan (weight 4.200 kg, age 2 months): Risdiplam oral syrup (Evrysdi) at 0.2 mg/kg/day (0.83 mg/day = 1.1 mL/day), 64 doses per bottle at current weight, renewable lifelong therapy.",
+          alt: "Hospital prescription from Hopital Mere et Enfant CHU Tangier dated December 14, 2026 prescribing Risdiplam Evrysdi oral syrup for Akdi Razan weighing 4.2 kg",
+          ariaLabel: "Inspect full size: Risdiplam (Evrysdi) Prescription — Tangier"
+        },
+        {
+          tag: "Urgency Note",
+          date: "Dec 14, 2026",
+          cardTitle: "Pediatrician's Handwritten Urgency Note",
+          org: "Service de Pédiatrie, CHU Tanger · Pr. Khabbache",
+          descHtml:
+            'Explicitly states therapy is <em>&ldquo;urgent to initiate in Razan given early diagnosis and <bdi dir="ltr">SMA Type 1</bdi>.&rdquo;</em>',
+          lbTitle: "Physician's Clinical Urgency Note — Tangier",
+          lbMeta: "Service de Pédiatrie, CHU Tanger · Dec 14, 2026",
+          lbSummary:
+            "Signed handwritten urgency note by Pr. Kaoutar Khabbache stating: 'Urgent to initiate in Razan given the early diagnosis and the SMA Type 1 form.'",
+          alt: "Handwritten medical urgency note stamped and signed by Pr. Kaoutar Khabbache in Tangier stating treatment is urgent to initiate for Razan given early diagnosis and SMA Type 1",
+          ariaLabel: "Inspect full size: Physician's Clinical Urgency Note — Tangier"
+        },
+        {
+          tag: "Biochemistry",
+          date: "Dec 7, 2026",
+          cardTitle: "Creatine Kinase (CK) Lab Result (Tangier)",
+          org: "Laboratoire Alami · Dr. Meryem Alami",
+          descHtml:
+            'Baseline <bdi dir="ltr">CK</bdi> level measured at <bdi dir="ltr">166 UI/L</bdi> (reference <bdi dir="ltr">&lt;301 UI/L</bdi>) as part of the neuromuscular workup.',
+          lbTitle: "Creatine Kinase (CK) Biochemistry Report — Tangier",
+          lbMeta: "Laboratoire Alami d'Analyses Médicales · Dec 7, 2026",
+          lbSummary:
+            "Blood biochemistry report for Bébé Razane Akdi (DOB 22-10-2026) showing Creatine Kinase (CK) at 166 UI/L (normal reference <301 UI/L), ordered by Dr. Kaoutar Khabbache and validated by Dr. Meryem Alami.",
+          alt: "Creatine Kinase blood biochemistry lab report from Laboratoire Alami in Tangier dated December 7, 2026 showing 166 UI/L for Bebe Razane Akdi, with reference ID and barcode obscured",
+          ariaLabel: "Inspect full size: Creatine Kinase (CK) Biochemistry Report — Tangier"
+        },
+        {
+          tag: "Clinical Order",
+          date: "Dec 5, 2026",
+          cardTitle: "Diagnostic Workup Order (Tangier)",
+          org: "Clinique Internationale du Nord · Tangier",
+          descHtml:
+            'Initial pediatric diagnostic workup order for <bdi dir="ltr">CPK</bdi> testing at the start of Razan\'s December evaluation.',
+          lbTitle: "Initial Diagnostic Lab Order — Tangier",
+          lbMeta: "Clinique Internationale du Nord · Dec 5, 2026",
+          lbSummary:
+            "Initial diagnostic order dated December 5, 2026 in Tangier for Akdi Razan requesting CPK testing during early evaluation, stamped and signed by the pediatric team and laboratory.",
+          alt: "Medical laboratory order from Clinique Internationale du Nord in Tangier dated December 5, 2026 requesting CPK testing for Akdi Razan, with receipt reference number obscured",
+          ariaLabel: "Inspect full size: Initial Diagnostic Lab Order — Tangier"
+        }
+      ]
+    },
+
+    ar: {
+      pageTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان أكدي (SMA Type 1)",
+      metaDescription:
+        "اسمي رزان أكدي، وُلدتُ في 22 أكتوبر 2026 بالمغرب وشُخّصتُ بضمور العضلات الشوكي من النوع الأول (SMA Type 1). اقرؤوا قصتي، وتفحّصوا وثائقي الطبية الموثّقة، وساعدوني في سباق مع الزمن.",
+      ogTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان أكدي (SMA Type 1)",
+      ogDescription:
+        "الرضيعة رزان أكدي (مواليد 22 أكتوبر 2026، المغرب) مصابة بضمور العضلات الشوكي من النوع الأول (SMA Type 1). تفحّصوا الوثائق الطبية الموثّقة وشاركوا نداءها الإنساني.",
+      ogLocale: "ar_MA",
+      twitterTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان أكدي (SMA Type 1)",
+      twitterDescription:
+        "الرضيعة رزان أكدي (مواليد 22 أكتوبر 2026، المغرب) مصابة بضمور العضلات الشوكي SMA Type 1. اقرؤوا قصتها وتفحّصوا الوثائق الطبية الموثّقة وشاركوا حملتها.",
+      shareUrl: SITE_URL + "/?lang=ar",
+      whatsappMessage:
+        "مرحباً أيها العالم، أرجو قراءة النداء الإنساني الموثّق للرضيعة رزان أكدي (ضمور العضلات الشوكي SMA Type 1) والمساهمة في إيصال صوتها: " +
+        SITE_URL +
+        "/?lang=ar",
+      copiedLabel: "تم نسخ الرابط!",
+      copiedToastPrefix: "تم نسخ الرابط:",
+      copyFallbackPrefix: "يرجى نسخ الرابط:",
+
+      text: {
+        skipLink: "الانتقال إلى المحتوى الرئيسي",
+        brandName: "رزان أكدي",
+        navVoice: "صوتي",
+        navTreatment: "العلاج",
+        navDocuments: "الوثائق الطبية",
+        navSupport: "شارك وادعم",
+        headerCta: "ادعم الحملة",
+        heroEyebrow: "نداء إنساني موثّق · المغرب",
+        heroTitle: "مرحباً أيها العالم،",
+        heroSubtitle:
+          "اسمي رزان أكدي. وُلدتُ في 22 أكتوبر 2026 بالمغرب. هذا صوتي يناديكم طلباً للمساعدة في سباق مع الزمن.",
+        primaryCta: "ادعم حملتي على Kiwi Collecte",
+        secondaryCta: "تصفّح الوثائق الطبية",
+        ctaStatusNote: IS_KIWI_PENDING
+          ? "يقوم والدا رزان حالياً بإتمام الرابط الرسمي لحملة Kiwi Collecte. اضغطوا لمعرفة المستجدات أو لمشاركة ندائها اليوم."
+          : "الرابط الرسمي لحملة Kiwi Collecte متاح الآن، ويخضع حالياً للمراجعة القياسية للمنصة لمدة 48 ساعة قبل فتح باب التبرعات.",
+        heroCaption:
+          "صورة تمثيلية مولّدة بالذكاء الاصطناعي لحماية خصوصية رزان من مستغلّي الترند.",
+        factDobLabel: "تاريخ الميلاد",
+        factDobValue: "22 أكتوبر 2026",
+        factDiagLabel: "التشخيص المؤكّد",
+        factCareLabel: "الرعاية الموثّقة",
+        factCareValue: "طنجة، الدار البيضاء وتطوان",
+        voiceKicker: "صوتي",
+        voiceHeading: "صغيرةٌ جداً على الكلام، لكنني أقاوم كل يوم",
+        voiceLead:
+          "عمري بضعة أسابيع فقط. لا أستطيع بعد رفع رأسي بمفردي، ولا أستطيع أن أعبّر لكم بالكلمات عن مدى رغبتي في أن أكبر وأبتسم وأتنفّس بسهولة، وأكتشف هذا العالم بين ذراعي والديّ.",
+        voiceQuote:
+          "مع ضمور العضلات الشوكي من النوع الأول، كل يوم يمر يعني قوةً وحركةً ونفَساً. وبفضل اكتشاف الأطباء للتشخيص مبكراً، فإن البدء الفوري بالعلاج قادر على تغيير مجرى حياتي بالكامل.",
+        voiceP3:
+          "تبذل أسرتي كل ما في وسعها، ونحن نشارك وثائقي الطبية الموثّقة بكل شفافية لتتأكدوا بأنفسكم من حقيقة هذا النداء. سواء ساهمتم عند فتح باب التبرعات على صفحة Kiwi Collecte الرسمية، أو شاركتم قصتي مع من يستطيع المساعدة اليوم، فأنتم تمنحونني وقتاً ثميناً للحياة.",
+        treatmentKicker: "العلاج والاحتياجات العاجلة",
+        treatmentHeading: "خطة الرعاية الموثّقة في طنجة — ديسمبر 2026",
+        treatmentIntro:
+          "استناداً إلى الملف الطبي الموثّق لرزان في ديسمبر 2026 بمستشفى الأم والطفل (المركز الاستشفائي الجامعي طنجة - تطوان - الحسيمة)، تتطلّب حالتها البدء العاجل بالعلاج الموجّه إلى جانب متابعة متخصّصة متعددة التخصصات.",
+        therapyBadge: "أولوية عاجلة · وصفة 14 ديسمبر 2026",
+        specWeightLabel: "الوزن الموثّق",
+        specDosageLabel: "الجرعة الموصوفة",
+        specSupplyLabel: "العبوات والاستمرارية",
+        specGeneticsLabel: "التأكيد الجيني",
+        specFollowupLabel: "المتابعة البيولوجية",
+        specCenterLabel: "المركز الطبي الواصف",
+        specCenterVal: "مصلحة طب الأطفال، المركز الاستشفائي الجامعي طنجة - تطوان - الحسيمة",
+        careHeading: "خطة الرعاية متعددة التخصصات",
+        care1Title: "العلاج الطبيعي الحركي",
+        care2Title: "طب العظام والمفاصل",
+        care2Desc:
+          "متابعة مبكّرة للعمود الفقري والهيكل العظمي لدعم النمو السليم والوقاية من التقلّصات مع نمو رزان.",
+        care3Title: "طب أعصاب الأطفال",
+        care3Desc:
+          "إشراف متخصّص في طب أعصاب الأطفال لتتبّع التطوّر الحركي وضبط الجرعة حسب الوزن ومراقبة الاستجابة للعلاج.",
+        care4Title: "التغذية السريرية",
+        care4Desc:
+          "توجيه غذائي دقيق للرضّع لضمان رضاعة آمنة وسعرات كافية وزيادة صحية منتظمة في الوزن.",
+        docsKicker: "الوثائق الطبية الموثّقة",
+        docsHeading: "وثائق طبية مفتوحة لشفافية وثقة كاملة",
+        docsIntro:
+          "كل معلومة في هذه الصفحة مدعومة بتحاليل مخبرية رسمية ووصفات استشفائية وتقارير طبية صادرة بالمغرب في ديسمبر 2026. اضغطوا على أي وثيقة لمعاينتها بملء الشاشة وتكبيرها.",
+        docZoomPill: "وثيقة موثّقة · اضغط للتكبير",
+        supportKicker: "شارك وادعم",
+        supportHeading: "كل مشاركة توصل صوت رزان إلى قلوب رحيمة",
+        shareDivider: "ساهم في إيصال صوت رزان اليوم",
+        whatsappBtn: "مشاركة عبر واتساب",
+        copyLinkBtn: "نسخ الرابط",
+        directLinkLabel: "الرابط المباشر:",
+        footerTitle: "مرحباً أيها العالم — من أجل الرضيعة رزان أكدي",
+        footerNote:
+          "نُشرت هذه الصفحة بكرامة وخصوصية: استُخدمت صورة تمثيلية مولّدة بالذكاء الاصطناعي بدل الصور الشخصية لحماية خصوصية رزان؛ كما جرى إخفاء الرموز الشريطية وأرقام الملفات وأرقام الهواتف الخاصة في جميع الوثائق الطبية. تُعرض هذه السجلات للشفافية الإنسانية فقط ولا تُغني عن الاستشارة الطبية.",
+        stickyCta: "ادعم رزان على Kiwi Collecte",
+        modalBadge: "مراجعة المنصة خلال 48 ساعة",
+        modalTitle: "الرابط الرسمي لحملة Kiwi Collecte متاح الآن",
+        modalSubtext:
+          "شكراً لوقوفكم بجانب الرضيعة رزان. وخلال فترة المراجعة القياسية، تبقى مشاركة صفحتها عبر واتساب من أسرع السبل لإيصال ندائها إلى أهل الخير.",
+        modalCopyBtn: "نسخ رابط akdirazan.com",
+        lbHint: "اضغطوا على الصورة أو استخدموا + / − للتكبير · اسحبوا أو استخدموا الأسهم للتنقّل بين الوثائق"
+      },
+
+      html: {
+        factDiagValue: 'ضمور العضلات الشوكي <bdi class="ltr-isolate" dir="ltr">(SMA Type 1)</bdi>',
+        voiceP1:
+          'في ديسمبر 2026، أكّدت الفحوصات الجينية بالمغرب إصابتي بمرض <strong>ضمور العضلات الشوكي من النوع الأول <bdi class="ltr-isolate" dir="ltr">(SMA Type 1)</bdi></strong> &mdash; وهو مرض وراثي عصبي عضلي نادر وشديد ناتج عن حذف متماثل الزيجوت للإكسون 7 في جين <em><bdi class="ltr-isolate" dir="ltr">SMN1</bdi></em> <bdi class="ltr-isolate" dir="ltr">(0+0)</bdi>، مع وجود نسختين من جين <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em> <bdi class="ltr-isolate" dir="ltr">(1+1)</bdi>. ومن دون كمية كافية من بروتين <bdi class="ltr-isolate" dir="ltr">SMN</bdi> الحيوي، تضعف الخلايا العصبية الحركية المسؤولة عن الحركة والبلع والتنفّس تدريجياً ولا يمكن تعويض ما يُفقد منها.',
+        voiceP2:
+          'التدخّل الطبي المبكّر هو أهم ما أحتاجه الآن. فكل أسبوع يمر من دون علاج معدِّل للمرض يعرّضني لفقدان لا رجعة فيه للخلايا العصبية الحركية. وقد دوّن أطباء الأطفال في طنجة بوضوح في ملفي أن <strong>بدء العلاج عاجل نظراً للتشخيص المبكّر ولنوع المرض <bdi class="ltr-isolate" dir="ltr">SMA Type 1</bdi></strong>.',
+        voiceSignoff:
+          "بكل امتنان وأمل،<br><strong>رزان أكدي</strong> <span>&mdash; بلسان والديّ، المغرب</span>",
+        therapyTitle: 'محلول ريسديبلام الفموي — <bdi class="ltr-isolate" dir="ltr">Risdiplam (Evrysdi)</bdi>',
+        therapySummary:
+          'شراب فموي يومي معدِّل للمرض يساعد الجسم على إنتاج المزيد من بروتين <bdi class="ltr-isolate" dir="ltr">SMN</bdi> الوظيفي انطلاقاً من الجين الاحتياطي <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em>، مما يدعم بقاء الخلايا العصبية الحركية لدى الرضّع المصابين بـ <bdi class="ltr-isolate" dir="ltr">SMA Type 1</bdi>.',
+        specWeightVal: '<bdi class="ltr-isolate" dir="ltr">4.2 kg</bdi> (ديسمبر 2026، بعمر نحو شهرين)',
+        specDosageVal:
+          '<bdi class="ltr-isolate" dir="ltr">0.2 mg/kg/day</bdi> &mdash; أي <bdi class="ltr-isolate" dir="ltr">0.83 mg (1.1 mL)</bdi> يومياً',
+        specSupplyVal:
+          'حوالي 64 جرعة لكل قارورة عند وزن <bdi class="ltr-isolate" dir="ltr">4.2 kg</bdi>؛ علاج مستمر قابل للتجديد',
+        specGeneticsVal:
+          'حذف الإكسون 7 لجين <bdi class="ltr-isolate" dir="ltr">SMN1 (0+0)</bdi> &middot; نسختان من <bdi class="ltr-isolate" dir="ltr">SMN2 (1+1)</bdi>',
+        specFollowupVal:
+          'مراقبة دورية لأنزيم <bdi class="ltr-isolate" dir="ltr">CPK</bdi> وأنزيمات الكبد (مستوى <bdi class="ltr-isolate" dir="ltr">CK</bdi> الأساسي: <bdi class="ltr-isolate" dir="ltr">166 UI/L</bdi>)',
+        careIntro:
+          'إلى جانب دواء <bdi class="ltr-isolate" dir="ltr">Risdiplam (Evrysdi)</bdi>، يحدّد ملف المرض المزمن الرسمي <bdi class="ltr-isolate" dir="ltr">(ALD)</bdi> أربع ركائز متخصّصة أساسية لحماية حركة رزان ووضعيتها وتنفّسها ونموّها:',
+        care1Desc:
+          'تأهيل تنفّسي وحركي لطيف (<em>الترويض الطبي الحركي &mdash; <bdi class="ltr-isolate" dir="ltr">Kinésithérapie motrice</bdi></em>) للحفاظ على مرونة المفاصل وحركة الصدر ودعم القوة العضلية.',
+        disclaimerText:
+          "<strong>تنويه الشفافية الطبية:</strong> تُعرض الملخّصات والوثائق الطبية في هذه الصفحة حصرياً لأغراض التحقق الإنساني والشفافية أمام المتبرّعين، ولا تُعدّ استشارة طبية ولا تغني عن تشخيص أو توجيهات الأطباء المختصين.",
+        privacyBannerCopy:
+          "<strong>تنويه الخصوصية والتحقق:</strong> جرى إخفاء الرموز الشريطية وأرقام الملفات والمراجع وأرقام الهواتف الخاصة حمايةً لخصوصية الرضيعة رزان، بينما بقيت أسماء المؤسسات الطبية والتواريخ وتوقيعات وأختام الأطباء والتشخيصات ظاهرة بالكامل لأغراض التحقق.",
+        supportCopy:
+          'حتى وإن لم تتمكنوا من المساهمة المالية حالياً، فإن مشاركة <strong><bdi dir="ltr">akdirazan.com</bdi></strong> مع صديق أو مجموعة عائلية أو مجتمع قد توصل صوت رزان إلى من يستطيع مساعدتها على بدء العلاج في الوقت المناسب.',
+        footerMeta:
+          'مواليد 22 أكتوبر 2026 &middot; المغرب &middot; <a href="https://akdirazan.com/?lang=ar" dir="ltr">https://akdirazan.com</a>',
+        modalDesc:
+          'صفحة الحملة الرسمية للرضيعة رزان (<a href="https://www.kiwicollecte.ma/--gpr43c" target="_blank" rel="noopener noreferrer" dir="ltr">kiwicollecte.ma/--gpr43c</a>) متاحة الآن وتخضع حالياً <strong>للمراجعة القياسية لمنصة Kiwi Collecte لمدة 48 ساعة</strong> قبل فتح باب التبرعات.'
+      },
+
+      aria: {
+        brandAria: "الصفحة الرئيسية لنداء الرضيعة رزان أكدي الإنساني",
+        navAria: "التنقّل الرئيسي",
+        langSwitcherAria: "تبديل اللغة",
+        heroFactsAria: "أبرز المعطيات الطبية الموثّقة",
+        disclaimerAria: "تنويه الشفافية الطبية",
+        privacyBannerAria: "تنويه حماية الخصوصية في الوثائق الطبية",
+        stickyBarAria: "إجراءات سريعة لدعم الحملة",
+        whatsappAria: "مشاركة نداء الرضيعة رزان أكدي عبر واتساب",
+        modalCloseAria: "إغلاق النافذة",
+        lbToolbarAria: "أدوات تكبير الوثيقة والتنقّل بينها",
+        lbZoomOut: "تصغير",
+        lbZoomIn: "تكبير",
+        lbZoomReset: "إعادة ضبط التكبير",
+        lbClose: "إغلاق عارض الوثائق",
+        lbPrev: "الوثيقة الطبية السابقة",
+        lbNext: "الوثيقة الطبية التالية",
+        lbViewportAria: "عارض الوثيقة الطبية القابل للتكبير. اضغطوا على الصورة للتكبير أو الإعادة."
+      },
+
+      title: {
+        whatsappBtn: "مشاركة عبر واتساب",
+        lbZoomOut: "تصغير (-)",
+        lbZoomIn: "تكبير (+)",
+        lbZoomReset: "إعادة الضبط (0)",
+        lbClose: "إغلاق (Esc)"
+      },
+
+      alt: {
+        heroImageAlt:
+          "صورة تمثيلية مولّدة بالذكاء الاصطناعي لرضيعة مستلقية بهدوء مع يد أحد والديها برفق على كتفها، اختيرت لتمثيل الرضيعة رزان أكدي وحماية خصوصيتها خلال حملة علاج ضمور العضلات الشوكي"
+      },
+
+      docs: [
+        {
+          tag: "تحليل جيني",
+          date: "9 ديسمبر 2026",
+          cardTitle: "التأكيد الجيني الوطني (الدار البيضاء)",
+          org: "المختبر الوطني محمد السادس للتحاليل الطبية · أ. إلهام الرتبي",
+          descHtml:
+            'يؤكّد حذفاً متماثل الزيجوت للإكسون 7 في جين <em><bdi class="ltr-isolate" dir="ltr">SMN1</bdi></em> <bdi class="ltr-isolate" dir="ltr">(0+0)</bdi> ونسختين من <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em> <bdi class="ltr-isolate" dir="ltr">(1+1)</bdi> للرضيعة رزان أكدي (تاريخ الميلاد <bdi class="ltr-isolate" dir="ltr">22/10/2026</bdi>).',
+          lbTitle: "تقرير التأكيد الجيني الوطني — الدار البيضاء",
+          lbMeta: "المختبر الوطني محمد السادس للتحاليل الطبية · 9 ديسمبر 2026",
+          lbSummary:
+            "تقرير جيني يؤكّد الحذف المتماثل للإكسون 7 في جين SMN1 (0+0) مع نسختين من جين SMN2 (1+1)، وهو ما يتوافق مع ضمور العضلات الشوكي الطفولي. موقّع من البروفيسورة إلهام الرتبي، أخصائية الوراثة الطبية.",
+          alt: "تقرير جيني من المختبر الوطني محمد السادس بالدار البيضاء يؤكد حذف الإكسون 7 لجين SMN1 ونسختين من SMN2 للرضيعة رزان أكدي مع إخفاء الرمز الشريطي ورقم الملف",
+          ariaLabel: "معاينة بالحجم الكامل: تقرير التأكيد الجيني الوطني — الدار البيضاء"
+        },
+        {
+          tag: "تحليل جيني",
+          date: "11 ديسمبر 2026",
+          cardTitle: "التقرير الجيني المخبري الجهوي (تطوان)",
+          org: "مختبر الفداء للتحاليل الطبية · د. فداء بنجبور",
+          descHtml:
+            'مصادقة مخبرية جهوية تؤكّد الطفرة الجينية لضمور العضلات الشوكي <bdi class="ltr-isolate" dir="ltr">(SMN1 0+0, SMN2 1+1)</bdi> بوصفة الدكتورة سلمى الغساسي.',
+          lbTitle: "التقرير الجيني المخبري الجهوي — تطوان",
+          lbMeta: "مختبر الفداء للتحاليل الطبية · 11 ديسمبر 2026",
+          lbSummary:
+            "تقرير وراثة جزيئية مُصادق عليه يسجّل حذف الإكسون 7 لجين SMN1 (0+0) مع نسختين من SMN2 (1+1)، بوصفة د. سلمى الغساسي ومصادقة د. فداء بنجبور.",
+          alt: "تقرير وراثة طبية من مختبر الفداء بتطوان يؤكد ضمور العضلات الشوكي الطفولي للرضيعة رزان أكدي مع إخفاء الرمز الشريطي ورقم الملف",
+          ariaLabel: "معاينة بالحجم الكامل: التقرير الجيني المخبري الجهوي — تطوان"
+        },
+        {
+          tag: "ملف مرض مزمن (ALD)",
+          date: "14 ديسمبر 2026",
+          cardTitle: "ملف الفحص الطبي لمرض طويل الأمد ALD (طنجة)",
+          org: "مصلحة طب الأطفال، المركز الاستشفائي الجامعي طنجة · أ. كوثر خباش",
+          descHtml:
+            'يوثّق تشخيص <bdi dir="ltr">SMA Type 1</bdi>، ووزن <bdi dir="ltr">4.2 kg</bdi>، وبروتوكول دواء <bdi dir="ltr">Risdiplam (Evrysdi)</bdi>، وخطة الرعاية المتعددة التخصصات.',
+          lbTitle: "ملف الفحص الطبي لمرض مزمن (ALD) — طنجة",
+          lbMeta: "مصلحة طب الأطفال، طنجة · 14 ديسمبر 2026",
+          lbSummary:
+            "ملف طبي رسمي لمرض طويل الأمد يوثّق تشخيص ضمور العضلات الشوكي من النوع الأول، والنتائج الجينية، ومستوى CPK (166 UI/L)، والوزن (4.2 kg)، وبروتوكول Risdiplam (Evrysdi) بجرعة 0.2 mg/kg/day، والمتابعة البيولوجية والاختصاصات المساندة (ترويض حركي، عظام، أعصاب أطفال، تغذية).",
+          alt: "ملف فحص طبي رسمي لمرض مزمن ALD محرر بطنجة بتاريخ 14 ديسمبر 2026 يوثق تشخيص SMA Type 1 وجرعة دواء Risdiplam Evrysdi لوزن 4.2 كغ وخطة الرعاية المتعددة التخصصات",
+          ariaLabel: "معاينة بالحجم الكامل: ملف الفحص الطبي لمرض مزمن ALD — طنجة"
+        },
+        {
+          tag: "وصفة طبية",
+          date: "14 ديسمبر 2026",
+          cardTitle: "الوصفة الطبية الرسمية لدواء Risdiplam (Evrysdi)",
+          org: "مستشفى الأم والطفل، المركز الاستشفائي الجامعي طنجة",
+          descHtml:
+            'تصف شراب <bdi class="ltr-isolate" dir="ltr">Risdiplam</bdi> الفموي (<bdi class="ltr-isolate" dir="ltr">0.2 mg/kg/day</bdi>؛ <bdi class="ltr-isolate" dir="ltr">1.1 mL</bdi> يومياً لوزن <bdi class="ltr-isolate" dir="ltr">4.2 kg</bdi>) كعلاج متجدّد مدى الحياة.',
+          lbTitle: "الوصفة الطبية الرسمية لدواء Risdiplam (Evrysdi) — طنجة",
+          lbMeta: "مستشفى الأم والطفل، المركز الاستشفائي الجامعي طنجة · 14 ديسمبر 2026",
+          lbSummary:
+            "وصفة استشفائية للرضيعة رزان أكدي (الوزن 4.200 kg، العمر شهران): شراب ريسديبلام الفموي (Evrysdi) بجرعة 0.2 mg/kg/day (0.83 mg/day = 1.1 mL/day)، بمعدل 64 جرعة لكل قارورة عند هذا الوزن، كعلاج متجدّد مدى الحياة.",
+          alt: "وصفة طبية من مستشفى الأم والطفل بالمركز الاستشفائي الجامعي طنجة بتاريخ 14 ديسمبر 2026 تصف شراب Risdiplam Evrysdi للرضيعة رزان أكدي بوزن 4.2 كغ",
+          ariaLabel: "معاينة بالحجم الكامل: الوصفة الطبية لدواء Risdiplam (Evrysdi) — طنجة"
+        },
+        {
+          tag: "مذكرة استعجال",
+          date: "14 ديسمبر 2026",
+          cardTitle: "مذكرة الاستعجال الطبية بخط طبيبة الأطفال",
+          org: "مصلحة طب الأطفال، المركز الاستشفائي الجامعي طنجة · أ. خباش",
+          descHtml:
+            'تنصّ صراحةً على أنه <em>«عاجل بدء العلاج لدى رزان نظراً للتشخيص المبكّر وشكل المرض <bdi dir="ltr">SMA Type 1</bdi>.»</em>',
+          lbTitle: "مذكرة الاستعجال السريري بخط الطبيبة — طنجة",
+          lbMeta: "مصلحة طب الأطفال، المركز الاستشفائي الجامعي طنجة · 14 ديسمبر 2026",
+          lbSummary:
+            "مذكرة خطّية موقّعة ومختومة من البروفيسورة كوثر خباش تؤكّد: «عاجل بدء العلاج لدى رزان نظراً للتشخيص المبكّر وشكل ضمور العضلات الشوكي من النوع الأول SMA Type 1.»",
+          alt: "مذكرة استعجال طبية مكتوبة بخط اليد وموقعة ومختومة من البروفيسورة كوثر خباش بطنجة تؤكد استعجال بدء العلاج لرزان نظراً للتشخيص المبكر وضمور العضلات الشوكي من النوع الأول",
+          ariaLabel: "معاينة بالحجم الكامل: مذكرة الاستعجال السريري — طنجة"
+        },
+        {
+          tag: "تحليل بيوكيميائي",
+          date: "7 ديسمبر 2026",
+          cardTitle: "نتيجة تحليل أنزيم الكرياتين كيناز CK (طنجة)",
+          org: "مختبر العلمي للتحاليل الطبية · د. مريم العلمي",
+          descHtml:
+            'مستوى <bdi dir="ltr">CK</bdi> الأساسي بلغ <bdi dir="ltr">166 UI/L</bdi> (القيمة المرجعية <bdi dir="ltr">&lt;301 UI/L</bdi>) ضمن التقييم العصبي العضلي.',
+          lbTitle: "تقرير تحليل الكرياتين كيناز (CK) البيوكيميائي — طنجة",
+          lbMeta: "مختبر العلمي للتحاليل الطبية · 7 ديسمبر 2026",
+          lbSummary:
+            "تقرير كيمياء دم للرضيعة رزان أكدي (تاريخ الميلاد 22-10-2026) يظهر أنزيم الكرياتين كيناز CK عند 166 UI/L (ضمن المجال المرجعي الطبيعي <301 UI/L)، بوصفة د. كوثر خباش ومصادقة د. مريم العلمي.",
+          alt: "تقرير تحليل الكرياتين كيناز من مختبر العلمي بطنجة بتاريخ 7 ديسمبر 2026 يظهر 166 UI/L للرضيعة رزان أكدي مع إخفاء الرقم المرجعي والرمز الشريطي",
+          ariaLabel: "معاينة بالحجم الكامل: تقرير تحليل الكرياتين كيناز CK — طنجة"
+        },
+        {
+          tag: "طلب تحليل طبي",
+          date: "5 ديسمبر 2026",
+          cardTitle: "طلب التقييم المخبري الأولي (طنجة)",
+          org: "مصحة الشمال الدولية · طنجة",
+          descHtml:
+            'طلب تشخيصي أولي من طب الأطفال لإجراء تحليل <bdi dir="ltr">CPK</bdi> في بداية التقييم الطبي لشهر ديسمبر.',
+          lbTitle: "طلب الفحص المخبري التشخيصي الأولي — طنجة",
+          lbMeta: "مصحة الشمال الدولية · 5 ديسمبر 2026",
+          lbSummary:
+            "وصفة طلب فحص مخبري أولي مؤرّخة في 5 ديسمبر 2026 بطنجة للرضيعة رزان أكدي لإجراء تحليل CPK ضمن التقييم المبكّر، مختومة وموقّعة من الفريق الطبي والمختبر.",
+          alt: "وصفة طلب تحليل مخبري من مصحة الشمال الدولية بطنجة بتاريخ 5 ديسمبر 2026 تطلب تحليل CPK للرضيعة رزان أكدي مع إخفاء رقم الطلب المرجعي",
+          ariaLabel: "معاينة بالحجم الكامل: طلب الفحص المخبري الأولي — طنجة"
+        }
+      ]
+    }
+  };
+
+  let currentLang = "en";
   let lastFocusedElement = null;
   let activeModal = null;
+
+  /* ========================================================================
+     Language Persistence & Resolution (?lang= > localStorage > en)
+     ======================================================================== */
+  function readSavedLang() {
+    try {
+      const stored = window.localStorage.getItem(STORAGE_KEY);
+      if (stored === "ar" || stored === "en") return stored;
+    } catch (_err) {
+      // Ignore storage access errors in private browsing
+    }
+    return null;
+  }
+
+  function saveLang(lang) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, lang);
+    } catch (_err) {
+      // Ignore storage access errors
+    }
+  }
+
+  function resolveInitialLang() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const paramLang = (params.get("lang") || "").trim().toLowerCase();
+      if (paramLang === "ar" || paramLang === "en") {
+        saveLang(paramLang);
+        return paramLang;
+      }
+    } catch (_err) {
+      // Ignore URL parsing errors
+    }
+    return readSavedLang() || "en";
+  }
+
+  function setMetaContent(selector, value) {
+    const el = document.querySelector(selector);
+    if (el && value) {
+      el.setAttribute("content", value);
+    }
+  }
 
   /* ========================================================================
      Focus Trap & Modal Helpers
@@ -76,12 +655,11 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
   }
 
   /* ========================================================================
-     1. Kiwi Collecte CTA Wiring & Pending Modal
+     1. Kiwi Collecte CTA Wiring & Fallback Modal
      ======================================================================== */
   const kiwiModal = document.getElementById("kiwi-modal");
   const kiwiCloseBtn = kiwiModal ? kiwiModal.querySelector("[data-modal-close]") : null;
   const kiwiCtas = document.querySelectorAll("[data-kiwi-cta]");
-  const kiwiStatusNotes = document.querySelectorAll("[data-kiwi-status-text]");
 
   kiwiCtas.forEach(function (cta) {
     cta.setAttribute("href", KIWI_COLLECTE_URL);
@@ -103,12 +681,6 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
     }
   });
 
-  if (!IS_KIWI_PENDING) {
-    kiwiStatusNotes.forEach(function (note) {
-      note.textContent = "Opens Razan's verified fundraising campaign on Kiwi Collecte.";
-    });
-  }
-
   if (kiwiModal) {
     if (kiwiCloseBtn) {
       kiwiCloseBtn.addEventListener("click", function () {
@@ -124,18 +696,22 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
   }
 
   /* ========================================================================
-     2. WhatsApp Share & Copy Link
+     2. WhatsApp Share & Copy Link (Language-Aware)
      ======================================================================== */
-  document.querySelectorAll("[data-whatsapp-share]").forEach(function (link) {
-    link.setAttribute("href", WHATSAPP_URL);
-  });
-
   const toastEl = document.getElementById("copy-toast");
   let toastTimer = null;
 
-  function showToast(message) {
+  function showToast(prefix, urlText) {
     if (!toastEl) return;
-    toastEl.textContent = message;
+    toastEl.textContent = "";
+    toastEl.appendChild(document.createTextNode(prefix + " "));
+    if (urlText) {
+      const urlSpan = document.createElement("span");
+      urlSpan.className = "ltr-isolate";
+      urlSpan.setAttribute("dir", "ltr");
+      urlSpan.textContent = urlText;
+      toastEl.appendChild(urlSpan);
+    }
     toastEl.hidden = false;
     window.clearTimeout(toastTimer);
     toastTimer = window.setTimeout(function () {
@@ -164,42 +740,47 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
 
   document.querySelectorAll("[data-copy-link]").forEach(function (btn) {
     const labelEl = btn.querySelector("[data-copy-label]");
-    const defaultLabel = labelEl ? labelEl.textContent : "Copy Link";
     let resetTimer = null;
 
     function markCopied() {
+      const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
       if (labelEl) {
-        labelEl.textContent = "Link Copied!";
+        const key = labelEl.getAttribute("data-i18n") || "copyLinkBtn";
+        labelEl.textContent = dict.copiedLabel;
         window.clearTimeout(resetTimer);
         resetTimer = window.setTimeout(function () {
-          labelEl.textContent = defaultLabel;
+          const activeDict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+          labelEl.textContent = activeDict.text[key] || activeDict.text.copyLinkBtn;
         }, 2200);
       }
-      showToast("Link copied: " + SITE_URL);
+      showToast(dict.copiedToastPrefix, dict.shareUrl);
     }
 
     btn.addEventListener("click", function () {
+      const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+      const targetUrl = dict.shareUrl;
+
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard
-          .writeText(SITE_URL)
+          .writeText(targetUrl)
           .then(markCopied)
           .catch(function () {
-            if (fallbackCopyText(SITE_URL)) {
+            if (fallbackCopyText(targetUrl)) {
               markCopied();
             } else {
-              showToast("Please copy: " + SITE_URL);
+              showToast(dict.copyFallbackPrefix, targetUrl);
             }
           });
-      } else if (fallbackCopyText(SITE_URL)) {
+      } else if (fallbackCopyText(targetUrl)) {
         markCopied();
       } else {
-        showToast("Please copy: " + SITE_URL);
+        showToast(dict.copyFallbackPrefix, targetUrl);
       }
     });
   });
 
   /* ========================================================================
-     3. Medical Document Lightbox with Zoom & Pan
+     3. Medical Document Lightbox with Zoom, Pan & RTL Swipe
      ======================================================================== */
   const docTriggers = Array.from(document.querySelectorAll(".doc-trigger"));
   const lightbox = document.getElementById("doc-lightbox");
@@ -222,7 +803,6 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
   let zoomIndex = 0;
   let fittedBaseWidth = 0;
 
-  // Drag-to-pan state
   let isPointerDown = false;
   let didDrag = false;
   let dragStartX = 0;
@@ -276,11 +856,25 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
     if (lbZoomReset) lbZoomReset.disabled = zoomIndex === 0;
   }
 
+  function syncLightboxMetadata() {
+    if (!docTriggers.length) return;
+    const trigger = docTriggers[currentDocIndex];
+    if (!trigger) return;
+    const thumbImg = trigger.querySelector("img");
+
+    if (lbImage) {
+      lbImage.alt = thumbImg ? thumbImg.alt : trigger.getAttribute("data-doc-title") || "";
+    }
+    if (lbTitle) lbTitle.textContent = trigger.getAttribute("data-doc-title") || "";
+    if (lbMeta) lbMeta.textContent = trigger.getAttribute("data-doc-meta") || "";
+    if (lbSummary) lbSummary.textContent = trigger.getAttribute("data-doc-summary") || "";
+    if (lbCounter) lbCounter.textContent = currentDocIndex + 1 + " / " + docTriggers.length;
+  }
+
   function renderDocument(index) {
     if (!docTriggers.length || !lbImage) return;
     currentDocIndex = (index + docTriggers.length) % docTriggers.length;
     const trigger = docTriggers[currentDocIndex];
-    const thumbImg = trigger.querySelector("img");
 
     zoomIndex = 0;
     fittedBaseWidth = 0;
@@ -288,12 +882,7 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
     lbImage.style.width = "";
 
     lbImage.src = trigger.getAttribute("data-doc-src") || "";
-    lbImage.alt = thumbImg ? thumbImg.alt : trigger.getAttribute("data-doc-title") || "";
-    if (lbTitle) lbTitle.textContent = trigger.getAttribute("data-doc-title") || "";
-    if (lbMeta) lbMeta.textContent = trigger.getAttribute("data-doc-meta") || "";
-    if (lbSummary) lbSummary.textContent = trigger.getAttribute("data-doc-summary") || "";
-    if (lbCounter) lbCounter.textContent = currentDocIndex + 1 + " / " + docTriggers.length;
-
+    syncLightboxMetadata();
     applyZoom();
   }
 
@@ -357,7 +946,6 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
       });
     }
 
-    // Tap/click image to toggle zoom; click empty dark viewport to close
     lbImage.addEventListener("click", function (event) {
       event.stopPropagation();
       if (didDrag) {
@@ -375,7 +963,6 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
       didDrag = false;
     });
 
-    // Mouse drag-to-pan when zoomed
     lbViewport.addEventListener("mousedown", function (event) {
       if (zoomIndex === 0 || event.button !== 0) return;
       isPointerDown = true;
@@ -404,7 +991,34 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
       lbViewport.classList.remove("is-dragging");
     });
 
-    // Recalculate fitted base width on resize when at 100%
+    // Horizontal touch-swipe navigation (direction-aware for LTR and RTL)
+    let touchStartX = 0;
+    let touchStartY = 0;
+    lbViewport.addEventListener(
+      "touchstart",
+      function (event) {
+        if (zoomIndex !== 0 || event.touches.length !== 1) return;
+        touchStartX = event.touches[0].clientX;
+        touchStartY = event.touches[0].clientY;
+      },
+      { passive: true }
+    );
+
+    lbViewport.addEventListener(
+      "touchend",
+      function (event) {
+        if (zoomIndex !== 0 || event.changedTouches.length !== 1) return;
+        const dx = event.changedTouches[0].clientX - touchStartX;
+        const dy = event.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 54 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          const isRtl = currentLang === "ar";
+          const step = dx < 0 ? (isRtl ? -1 : 1) : isRtl ? 1 : -1;
+          renderDocument(currentDocIndex + step);
+        }
+      },
+      { passive: true }
+    );
+
     window.addEventListener("resize", function () {
       if (!lightbox.hidden && zoomIndex === 0) {
         const rect = lbImage.getBoundingClientRect();
@@ -416,7 +1030,142 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
   }
 
   /* ========================================================================
-     4. Global Keyboard Shortcuts for Modals & Lightbox
+     4. Apply Language (EN / LTR <-> AR / RTL)
+     ======================================================================== */
+  const langButtons = Array.from(document.querySelectorAll("[data-lang-choice]"));
+
+  function applyLanguage(lang, options) {
+    const opts = options || {};
+    const nextLang = lang === "ar" ? "ar" : "en";
+    const dict = TRANSLATIONS[nextLang];
+    currentLang = nextLang;
+
+    document.documentElement.lang = nextLang;
+    document.documentElement.dir = nextLang === "ar" ? "rtl" : "ltr";
+
+    if (opts.persist !== false) {
+      saveLang(nextLang);
+    }
+
+    if (opts.updateUrl && window.history && typeof window.history.replaceState === "function") {
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", nextLang);
+        window.history.replaceState({}, "", url.pathname + url.search + url.hash);
+      } catch (_err) {
+        // Ignore history errors (e.g. file:// origin)
+      }
+    }
+
+    // Update language toggle active states
+    langButtons.forEach(function (btn) {
+      const isMatch = btn.getAttribute("data-lang-choice") === nextLang;
+      btn.classList.toggle("is-active", isMatch);
+      btn.setAttribute("aria-pressed", isMatch ? "true" : "false");
+    });
+
+    // Update <title> and dynamic meta/OG tags
+    document.title = dict.pageTitle;
+    setMetaContent('meta[name="description"]', dict.metaDescription);
+    setMetaContent('meta[property="og:title"]', dict.ogTitle);
+    setMetaContent('meta[property="og:description"]', dict.ogDescription);
+    setMetaContent('meta[property="og:locale"]', dict.ogLocale);
+    setMetaContent('meta[name="twitter:title"]', dict.twitterTitle);
+    setMetaContent('meta[name="twitter:description"]', dict.twitterDescription);
+
+    // Plain-text translations
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n");
+      if (key && Object.prototype.hasOwnProperty.call(dict.text, key)) {
+        el.textContent = dict.text[key];
+      }
+    });
+
+    // Rich inline-HTML translations
+    document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-html");
+      if (key && Object.prototype.hasOwnProperty.call(dict.html, key)) {
+        el.innerHTML = dict.html[key];
+      }
+    });
+
+    // ARIA labels, titles, and alt attributes
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-aria");
+      if (key && Object.prototype.hasOwnProperty.call(dict.aria, key)) {
+        el.setAttribute("aria-label", dict.aria[key]);
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-title]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-title");
+      if (key && Object.prototype.hasOwnProperty.call(dict.title, key)) {
+        el.setAttribute("title", dict.title[key]);
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      const key = el.getAttribute("data-i18n-alt");
+      if (key && Object.prototype.hasOwnProperty.call(dict.alt, key)) {
+        el.setAttribute("alt", dict.alt[key]);
+      }
+    });
+
+    // Update all 7 verified medical document cards + lightbox datasets
+    docTriggers.forEach(function (trigger, idx) {
+      const docData = dict.docs[idx];
+      if (!docData) return;
+
+      trigger.setAttribute("data-doc-title", docData.lbTitle);
+      trigger.setAttribute("data-doc-meta", docData.lbMeta);
+      trigger.setAttribute("data-doc-summary", docData.lbSummary);
+      trigger.setAttribute("aria-label", docData.ariaLabel);
+
+      const img = trigger.querySelector("img");
+      if (img) img.setAttribute("alt", docData.alt);
+
+      const tagEl = trigger.querySelector('[data-doc-field="tag"]');
+      const dateEl = trigger.querySelector('[data-doc-field="date"]');
+      const titleEl = trigger.querySelector('[data-doc-field="cardTitle"]');
+      const orgEl = trigger.querySelector('[data-doc-field="org"]');
+      const descEl = trigger.querySelector('[data-doc-field="desc"]');
+
+      if (tagEl) tagEl.textContent = docData.tag;
+      if (dateEl) dateEl.textContent = docData.date;
+      if (titleEl) titleEl.textContent = docData.cardTitle;
+      if (orgEl) orgEl.textContent = docData.org;
+      if (descEl) descEl.innerHTML = docData.descHtml;
+    });
+
+    if (lightbox && !lightbox.hidden) {
+      syncLightboxMetadata();
+    }
+
+    // Update WhatsApp share URLs & displayed share link
+    const waUrl = "https://wa.me/?text=" + encodeURIComponent(dict.whatsappMessage);
+    document.querySelectorAll("[data-whatsapp-share]").forEach(function (link) {
+      link.setAttribute("href", waUrl);
+    });
+
+    document.querySelectorAll("[data-share-url-display]").forEach(function (el) {
+      el.textContent = dict.shareUrl;
+    });
+  }
+
+  langButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const chosen = btn.getAttribute("data-lang-choice");
+      if (chosen && chosen !== currentLang) {
+        applyLanguage(chosen, { persist: true, updateUrl: true });
+      }
+    });
+  });
+
+  // Apply initial language immediately (?lang= -> localStorage -> default "en")
+  applyLanguage(resolveInitialLang(), { persist: false, updateUrl: false });
+
+  /* ========================================================================
+     5. Global Keyboard Shortcuts for Modals & Lightbox
      ======================================================================== */
   document.addEventListener("keydown", function (event) {
     if (kiwiModal && !kiwiModal.hidden) {
@@ -428,15 +1177,16 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
     }
 
     if (lightbox && !lightbox.hidden) {
+      const isRtl = currentLang === "ar";
       if (event.key === "Escape") {
         event.preventDefault();
         closeOverlay(lightbox);
       } else if (event.key === "ArrowLeft") {
         event.preventDefault();
-        renderDocument(currentDocIndex - 1);
+        renderDocument(currentDocIndex + (isRtl ? 1 : -1));
       } else if (event.key === "ArrowRight") {
         event.preventDefault();
-        renderDocument(currentDocIndex + 1);
+        renderDocument(currentDocIndex + (isRtl ? -1 : 1));
       } else if (event.key === "+" || event.key === "=") {
         event.preventDefault();
         if (zoomIndex < ZOOM_STEPS.length - 1) {
@@ -458,7 +1208,7 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
   });
 
   /* ========================================================================
-     5. Subtle Progressive Scroll Reveal
+     6. Subtle Progressive Scroll Reveal
      ======================================================================== */
   const revealNodes = document.querySelectorAll("[data-reveal]");
   const prefersReducedMotion =
@@ -466,6 +1216,11 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
 
   if (!prefersReducedMotion && "IntersectionObserver" in window && revealNodes.length) {
     document.documentElement.classList.add("js-ready");
+
+    document.querySelectorAll(".doc-card[data-reveal]").forEach(function (card, idx) {
+      card.style.transitionDelay = (idx % 3) * 70 + "ms";
+    });
+
     const observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
@@ -475,11 +1230,16 @@ const KIWI_COLLECTE_URL = "#kiwi-collecte-pending";
           }
         });
       },
-      { rootMargin: "0px 0px -40px 0px", threshold: 0.05 }
+      { rootMargin: "0px 0px -24px 0px", threshold: 0.01 }
     );
 
     revealNodes.forEach(function (node) {
-      observer.observe(node);
+      const rect = node.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.98) {
+        node.classList.add("is-visible");
+      } else {
+        observer.observe(node);
+      }
     });
   }
 })();
