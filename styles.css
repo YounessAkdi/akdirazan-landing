@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Razan Akdi — Humanitarian Appeal (https://akdirazan.com)
+   Razan — Humanitarian Appeal (https://akdirazan.com)
    Warm editorial linen palette · Lora + Nunito empathetic typography
    Centered mobile-first rhythm · Pure-CSS humanitarian craftsmanship
    ========================================================================== */
@@ -978,6 +978,19 @@ p:last-child {
   color: var(--ink-primary);
 }
 
+.clinical-specs > .spec-budget {
+  background: var(--gold-soft);
+  border-color: var(--gold-border);
+}
+
+.clinical-specs > .spec-budget dt {
+  color: var(--gold-ink);
+}
+
+.clinical-specs > .spec-budget dd strong {
+  color: var(--accent-deep);
+}
+
 .care-column {
   display: flex;
   flex-direction: column;
@@ -1231,6 +1244,12 @@ p:last-child {
   background: var(--accent-soft);
   border-color: var(--accent-border);
   color: var(--accent-deep);
+}
+
+.doc-tag-budget {
+  background: var(--gold-soft);
+  border-color: var(--gold-border);
+  color: var(--gold-ink);
 }
 
 .doc-date {
@@ -1912,6 +1931,10 @@ p:last-child {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .clinical-specs > .spec-budget {
+    grid-column: 1 / -1;
+  }
+
   .care-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2037,15 +2060,31 @@ p:last-child {
   }
 
   .doc-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 22px;
   }
 
-  /* Symmetrical 3 + 3 + 1 centered layout for the 7 verified medical documents */
+  .doc-card {
+    grid-column: span 2;
+  }
+
   .doc-card:last-child:nth-child(odd) {
-    grid-column: 2;
     max-width: none;
     margin-inline: 0;
+  }
+
+  /* Symmetrical 3 + 3 + 2 centered layout for 8 verified documents */
+  .doc-card:nth-child(3n + 1):nth-last-child(2) {
+    grid-column: 2 / span 2;
+  }
+
+  .doc-card:nth-child(3n + 2):last-child {
+    grid-column: 4 / span 2;
+  }
+
+  /* Symmetrical centered fallback if total document count is 3n + 1 */
+  .doc-card:nth-child(3n + 1):last-child {
+    grid-column: 3 / span 2;
   }
 }
 

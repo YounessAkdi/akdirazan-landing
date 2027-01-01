@@ -10,19 +10,19 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
   const TRANSLATIONS = {
     en: {
-      pageTitle: "Hello Humanity, — Support Baby Razan Akdi (SMA Type 1)",
+      pageTitle: "Hello Humanity, — Support Baby Razan (SMA Type 1)",
       metaDescription:
-        "My name is Razan Akdi. Born October 22, 2026 in Morocco and diagnosed with Spinal Muscular Atrophy (SMA) Type 1. Read my story, inspect verified medical records, and help in a race against time.",
-      ogTitle: "Hello Humanity, — Support Baby Razan Akdi (SMA Type 1)",
+        "My name is Razan. Born October 22, 2026 in Morocco and diagnosed with Spinal Muscular Atrophy (SMA) Type 1. Read my story, inspect verified medical records and our 167,156 MAD pharmacy quote, and help in a race against time.",
+      ogTitle: "Hello Humanity, — Support Baby Razan (SMA Type 1)",
       ogDescription:
-        "My name is Razan Akdi. Born October 22, 2026 in Morocco and diagnosed with SMA Type 1. View verified medical records and support my urgent treatment campaign.",
+        "My name is Razan. Born October 22, 2026 in Morocco and diagnosed with SMA Type 1. View verified medical records and support my 167,156 MAD urgent treatment campaign.",
       ogLocale: "en_US",
-      twitterTitle: "Hello Humanity, — Support Baby Razan Akdi (SMA Type 1)",
+      twitterTitle: "Hello Humanity, — Support Baby Razan (SMA Type 1)",
       twitterDescription:
-        "Born October 22, 2026 in Morocco and diagnosed with SMA Type 1. Read Razan's voice, inspect verified medical documentation, and share her campaign.",
+        "Born October 22, 2026 in Morocco and diagnosed with SMA Type 1. Read Razan's voice, inspect verified medical documentation (167,156 MAD goal), and share her campaign.",
       shareUrl: SITE_URL,
       whatsappMessage:
-        "Hello Humanity, please read baby Razan Akdi's verified medical appeal (SMA Type 1) and help share her voice: " +
+        "Hello Humanity, please read baby Razan's verified medical appeal (SMA Type 1 — Goal: 167,156 MAD) and help share her voice: " +
         SITE_URL,
       copiedLabel: "Link Copied!",
       copiedShortLabel: "Copied!",
@@ -31,7 +31,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       text: {
         skipLink: "Skip to main content",
-        brandName: "Razan Akdi",
+        brandName: "Razan",
         navVoice: "My Voice",
         navTreatment: "Treatment",
         navDocuments: "Documents",
@@ -40,7 +40,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         heroEyebrow: "Verified Humanitarian Appeal · Morocco",
         heroTitle: "Hello Humanity,",
         heroSubtitle:
-          "My name is Razan Akdi. I was born on October 22, 2026, in Morocco. This is my voice asking for help in a race against time.",
+          "My name is Razan. I was born on October 22, 2026, in Morocco. This is my voice asking for help in a race against time.",
         primaryCta: "Support My Campaign on Kiwi Collecte",
         secondaryCta: "View Medical Records",
         heroCaption:
@@ -70,6 +70,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         specFollowupLabel: "Biological Follow-Up",
         specCenterLabel: "Prescribing Center",
         specCenterVal: "Pediatric Service, CHU Tanger-Tétouan-Al Hoceima",
+        specBudgetLabel: "Verified Pharmacy Quote (Goal)",
         careHeading: "Multidisciplinary Care Plan",
         care1Title: "Motor Physiotherapy",
         care2Title: "Orthopedics",
@@ -84,7 +85,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         docsKicker: "Verified Medical Documents",
         docsHeading: "Open documentation for full trust",
         docsIntro:
-          "Every claim on this page is backed by official laboratory analyses, hospital prescriptions, and clinical records issued in Morocco in December 2026. Tap any document to inspect it full-screen and zoom in.",
+          "Every claim on this page is backed by official laboratory analyses, hospital prescriptions, clinical records, and a verified pharmacy quote (167,156 MAD) issued in Morocco in December 2026. Tap any document to inspect it full-screen and zoom in.",
         docZoomPill: "Verified Document · Tap to Zoom",
         supportKicker: "Share & Support",
         supportHeading: "Every share carries Razan's voice further",
@@ -92,9 +93,9 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         whatsappBtn: "Share on WhatsApp",
         copyLinkBtn: "Copy Link",
         directLinkLabel: "Direct link:",
-        footerTitle: "Hello Humanity — For Baby Razan Akdi",
+        footerTitle: "Hello Humanity — For Baby Razan",
         footerNote:
-          "Published with dignity and privacy: an AI-generated representation is used instead of personal photos to protect Razan's privacy; barcodes, dossier IDs, and private phone numbers are obscured on all medical documents. Shared strictly for humanitarian transparency and not as medical advice.",
+          "Published with dignity and privacy: an AI-generated representation is used instead of personal photos to protect Razan's privacy; the family surname, barcodes, dossier IDs, and private phone numbers are obscured on all documents. Shared strictly for humanitarian transparency and not as medical advice.",
         stickyCta: "Support on Kiwi Collecte",
         qrTitle: "Scan or Share Razan's Official QR Code",
         qrCaption:
@@ -107,15 +108,15 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       html: {
         ctaStatusNote:
-          'Official campaign approved &amp; live on Kiwi Collecte &mdash; Goal: <strong><bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi></strong>. Opens securely in a new tab.',
-        qrBadge: 'Live Campaign &middot; <bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi>',
+          'Official campaign approved &amp; live on Kiwi Collecte &mdash; Goal: <strong><bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi></strong> (verified pharmacy quote). Opens securely in a new tab.',
+        qrBadge: 'Live Campaign &middot; <bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi>',
         factDiagValue: '<bdi dir="ltr">SMA Type 1</bdi>',
         voiceP1:
           'In December 2026, genetic testing in Morocco confirmed that I have <strong>Spinal Muscular Atrophy (<bdi dir="ltr">SMA Type 1</bdi>)</strong> &mdash; a rare, severe genetic neuromuscular condition caused by a homozygous deletion of exon 7 in the <em><bdi dir="ltr">SMN1</bdi></em> gene, with two copies of <em><bdi dir="ltr">SMN2</bdi></em>. Without enough of the vital SMN protein, the specialized nerve cells in my spinal cord that control movement, swallowing, and breathing gradually weaken and cannot regenerate once lost.',
         voiceP2:
           'Early medical intervention matters more than anything. Every week that passes without disease-modifying therapy risks irreversible loss of motor neurons. My pediatricians in Tangier have written explicitly on my file that treatment is <strong>urgent to initiate given my early diagnosis and <bdi dir="ltr">SMA Type 1</bdi></strong>.',
         voiceSignoff:
-          "With gratitude and hope,<br><strong>Razan Akdi</strong> <span>&mdash; spoken through my parents, Morocco</span>",
+          "With gratitude and hope,<br><strong>Razan</strong> <span>&mdash; spoken through my parents, Morocco</span>",
         therapyTitle: 'Risdiplam (<bdi dir="ltr">Evrysdi</bdi>) Oral Solution',
         therapySummary:
           'A daily oral disease-modifying syrup designed to help the body produce more functional SMN protein from the backup <em><bdi dir="ltr">SMN2</bdi></em> gene, supporting motor neuron survival in infants with <bdi dir="ltr">SMA Type 1</bdi>.',
@@ -128,6 +129,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           '<bdi dir="ltr">SMN1</bdi> exon 7 deletion (<bdi dir="ltr">0+0</bdi>) &middot; 2 copies <bdi dir="ltr">SMN2 (1+1)</bdi>',
         specFollowupVal:
           'Routine <bdi dir="ltr">CPK</bdi> &amp; liver transaminases monitoring (baseline <bdi dir="ltr">CK: 166 UI/L</bdi>)',
+        specBudgetVal:
+          '<strong><bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi></strong> &mdash; 2 bottles of <bdi class="ltr-isolate" dir="ltr">Evrysdi 0.75 mg/mL</bdi> (<bdi class="ltr-isolate" dir="ltr">83,578 MAD</bdi> each, Pharmacie Zem Zem, Dec 31, 2026 &middot; <a href="#documents">see official quote</a>)',
         careIntro:
           'Alongside Risdiplam (<bdi dir="ltr">Evrysdi</bdi>), Razan\'s official Long-Term Illness (<bdi dir="ltr">ALD</bdi>) dossier outlines four essential specialist pillars to protect her mobility, posture, breathing, and growth:',
         care1Desc:
@@ -135,7 +138,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         disclaimerText:
           "<strong>Transparency Disclaimer:</strong> The medical summaries and clinical records presented on this page are shared solely for humanitarian verification and donor transparency. They are not intended as, and do not replace, professional medical advice, diagnosis, or clinical treatment guidance from qualified healthcare professionals.",
         privacyBannerCopy:
-          "<strong>Privacy &amp; Verification Notice:</strong> Barcodes, patient dossier/reference IDs, and private phone numbers are obscured for privacy, while institutional credentials, dates, physician signatures and stamps, and medical diagnoses remain fully visible for verification.",
+          "<strong>Privacy &amp; Verification Notice:</strong> The baby's family surname, barcodes, patient dossier/reference IDs, and private phone numbers are solidly obscured for privacy (leaving only her first name, Razan), while institutional credentials, dates, pharmacy pricing, physician signatures and stamps, and medical diagnoses remain fully visible for verification.",
         supportCopy:
           'Even if you cannot contribute financially right now, sharing <strong><bdi dir="ltr">akdirazan.com</bdi></strong> with one friend, family group, or community can connect Razan with someone who can help her begin treatment in time.',
         footerMeta:
@@ -143,14 +146,14 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
       },
 
       aria: {
-        brandAria: "Razan Akdi humanitarian appeal home",
+        brandAria: "Razan humanitarian appeal home",
         navAria: "Primary navigation",
         langSwitcherAria: "Language switcher",
         heroFactsAria: "Verified key medical facts",
         disclaimerAria: "Medical transparency disclaimer",
         privacyBannerAria: "Document privacy redaction notice",
         stickyBarAria: "Quick campaign actions",
-        whatsappAria: "Share Razan Akdi's appeal on WhatsApp",
+        whatsappAria: "Share Razan's appeal on WhatsApp",
         qrCloseAria: "Close QR notification",
         lbToolbarAria: "Document zoom and navigation controls",
         lbZoomOut: "Zoom out",
@@ -173,24 +176,38 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       alt: {
         heroImageAlt:
-          "AI-generated representation of a baby resting calmly on a patterned blanket with a parent's hand resting gently on her shoulder, inscribed: I don't want this campaign to affect me emotionally; that is why I want this AI-generated image to represent me — Baby Razan Akdi, Campaign for SMA Treatment",
+          "AI-generated representation of a baby resting calmly on a patterned blanket with a parent's hand resting gently on her shoulder, inscribed: I don't want this campaign to affect me emotionally; that is why I want this AI-generated image to represent me — Baby Razan, Campaign for SMA Treatment",
         qrImgAlt:
-          "Official Kiwi Collecte QR code for baby Razan Akdi's SMA Type 1 treatment campaign linking to https://www.kiwicollecte.ma/--gpr43c"
+          "Official Kiwi Collecte QR code for baby Razan's SMA Type 1 treatment campaign linking to https://www.kiwicollecte.ma/--gpr43c"
       },
 
       docs: [
+        {
+          tag: "Official Quote · 167,156 MAD",
+          date: "Dec 31, 2026",
+          cardTitle: "Evrysdi Pharmacy Budget Quote (Tangier)",
+          org: "Pharmacie Zem Zem · Dr. Naoufal Benayad",
+          descHtml:
+            'Stamped pharmacy quote (<bdi dir="ltr">Devis N&deg;251019</bdi>) for 2 bottles of <bdi dir="ltr">Evrysdi 0.75 mg/mL</bdi> at <bdi dir="ltr">83,578 MAD</bdi> each &mdash; Total: <strong><bdi dir="ltr">167,156 MAD</bdi></strong>.',
+          lbTitle: "Official Pharmacy Quote (167,156 MAD) — Tangier",
+          lbMeta: "Pharmacie Zem Zem · Dr. Naoufal Benayad · Dec 31, 2026",
+          lbSummary:
+            "Official stamped pharmacy quote (Devis N°251019) for Razan dated December 31, 2026 from Pharmacie Zem Zem (Tangier) for 2 bottles of Evrysdi 0.75 mg/mL at 83,578.00 MAD each, totaling 167,156.00 MAD TTC (167,156 Moroccan Dirhams).",
+          alt: "Official pharmacy quote Devis 251019 from Pharmacie Zem Zem in Tangier dated December 31, 2026 for 2 bottles of Evrysdi 0.75 mg/mL totaling 167,156 MAD for Razan, with family surname obscured",
+          ariaLabel: "Inspect full size: Official Pharmacy Quote (167,156 MAD) — Tangier"
+        },
         {
           tag: "Genetic Test",
           date: "Dec 9, 2026",
           cardTitle: "National Genetic Confirmation (Casablanca)",
           org: "Laboratoire National Mohammed VI · Pr. Ilham Ratbi",
           descHtml:
-            'Confirms homozygous <em><bdi dir="ltr">SMN1</bdi></em> exon 7 deletion (<bdi dir="ltr">0+0</bdi>) and 2 copies of <em><bdi dir="ltr">SMN2</bdi></em> (<bdi dir="ltr">1+1</bdi>) for Razan Akdi (DOB <bdi dir="ltr">22/10/2026</bdi>).',
+            'Confirms homozygous <em><bdi dir="ltr">SMN1</bdi></em> exon 7 deletion (<bdi dir="ltr">0+0</bdi>) and 2 copies of <em><bdi dir="ltr">SMN2</bdi></em> (<bdi dir="ltr">1+1</bdi>) for Razan (DOB <bdi dir="ltr">22/10/2026</bdi>).',
           lbTitle: "Genetic Confirmation Report — Casablanca",
           lbMeta: "Laboratoire National Mohammed VI d'Analyses Médicales · Dec 9, 2026",
           lbSummary:
             "Confirmed homozygous deletion of exon 7 of the SMN1 gene (0+0) with 2 copies of SMN2 (1+1), compatible with infantile Spinal Muscular Atrophy. Signed by Pr. Ilham Ratbi, Medical Geneticist.",
-          alt: "Genetic report from Laboratoire National Mohammed VI in Casablanca confirming homozygous SMN1 exon 7 deletion and two SMN2 copies for Razan Akdi, with barcodes and patient ID obscured",
+          alt: "Genetic report from Laboratoire National Mohammed VI in Casablanca confirming homozygous SMN1 exon 7 deletion and two SMN2 copies for Razan, with surname, barcodes, and patient ID obscured",
           ariaLabel: "Inspect full size: Genetic Confirmation Report — Casablanca"
         },
         {
@@ -204,7 +221,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbMeta: "Laboratoire Al Fidae d'Analyses Médicales · Dec 11, 2026",
           lbSummary:
             "Validated molecular genetics report recording the SMN1 exon 7 homozygous deletion (0+0) and 2 copies of SMN2 (1+1). Prescribed by Dr. Salma El Ghissassi and validated by Dr. Fidae Benjabbor.",
-          alt: "Medical genetics report from Laboratoire Al Fidae in Tetouan confirming infantile spinal muscular atrophy for Bebe Akdi Razan, with barcode and dossier number obscured",
+          alt: "Medical genetics report from Laboratoire Al Fidae in Tetouan confirming infantile spinal muscular atrophy for Baby Razan, with surname, barcode, and dossier number obscured",
           ariaLabel: "Inspect full size: Regional Laboratory Genetic Report — Tétouan"
         },
         {
@@ -231,8 +248,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbTitle: "Risdiplam (Evrysdi) Prescription — Tangier",
           lbMeta: "Hôpital Mère et Enfant, CHU Tanger · Dec 14, 2026",
           lbSummary:
-            "Hospital prescription for Akdi Razan (weight 4.200 kg, age 2 months): Risdiplam oral syrup (Evrysdi) at 0.2 mg/kg/day (0.83 mg/day = 1.1 mL/day), 64 doses per bottle at current weight, renewable lifelong therapy.",
-          alt: "Hospital prescription from Hopital Mere et Enfant CHU Tangier dated December 14, 2026 prescribing Risdiplam Evrysdi oral syrup for Akdi Razan weighing 4.2 kg",
+            "Hospital prescription for Razan (weight 4.200 kg, age 2 months): Risdiplam oral syrup (Evrysdi) at 0.2 mg/kg/day (0.83 mg/day = 1.1 mL/day), 64 doses per bottle at current weight, renewable lifelong therapy.",
+          alt: "Hospital prescription from Hopital Mere et Enfant CHU Tangier dated December 14, 2026 prescribing Risdiplam Evrysdi oral syrup for Razan weighing 4.2 kg, with family surname obscured",
           ariaLabel: "Inspect full size: Risdiplam (Evrysdi) Prescription — Tangier"
         },
         {
@@ -259,8 +276,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbTitle: "Creatine Kinase (CK) Biochemistry Report — Tangier",
           lbMeta: "Laboratoire Alami d'Analyses Médicales · Dec 7, 2026",
           lbSummary:
-            "Blood biochemistry report for Bébé Razane Akdi (DOB 22-10-2026) showing Creatine Kinase (CK) at 166 UI/L (normal reference <301 UI/L), ordered by Dr. Kaoutar Khabbache and validated by Dr. Meryem Alami.",
-          alt: "Creatine Kinase blood biochemistry lab report from Laboratoire Alami in Tangier dated December 7, 2026 showing 166 UI/L for Bebe Razane Akdi, with reference ID and barcode obscured",
+            "Blood biochemistry report for Bébé Razane (DOB 22-10-2026) showing Creatine Kinase (CK) at 166 UI/L (normal reference <301 UI/L), ordered by Dr. Kaoutar Khabbache and validated by Dr. Meryem Alami.",
+          alt: "Creatine Kinase blood biochemistry lab report from Laboratoire Alami in Tangier dated December 7, 2026 showing 166 UI/L for Baby Razane, with surname, reference ID, and barcode obscured",
           ariaLabel: "Inspect full size: Creatine Kinase (CK) Biochemistry Report — Tangier"
         },
         {
@@ -273,27 +290,27 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbTitle: "Initial Diagnostic Lab Order — Tangier",
           lbMeta: "Clinique Internationale du Nord · Dec 5, 2026",
           lbSummary:
-            "Initial diagnostic order dated December 5, 2026 in Tangier for Akdi Razan requesting CPK testing during early evaluation, stamped and signed by the pediatric team and laboratory.",
-          alt: "Medical laboratory order from Clinique Internationale du Nord in Tangier dated December 5, 2026 requesting CPK testing for Akdi Razan, with receipt reference number obscured",
+            "Initial diagnostic order dated December 5, 2026 in Tangier for Razan requesting CPK testing during early evaluation, stamped and signed by the pediatric team and laboratory.",
+          alt: "Medical laboratory order from Clinique Internationale du Nord in Tangier dated December 5, 2026 requesting CPK testing for Razan, with surname and receipt reference number obscured",
           ariaLabel: "Inspect full size: Initial Diagnostic Lab Order — Tangier"
         }
       ]
     },
 
     ar: {
-      pageTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان أكدي (SMA Type 1)",
+      pageTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان (SMA Type 1)",
       metaDescription:
-        "اسمي رزان أكدي، وُلدتُ في 22 أكتوبر 2026 بالمغرب وشُخّصتُ بضمور العضلات الشوكي من النوع الأول (SMA Type 1). اقرؤوا قصتي، وتفحّصوا وثائقي الطبية الموثّقة، وساعدوني في سباق مع الزمن.",
-      ogTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان أكدي (SMA Type 1)",
+        "اسمي رزان، وُلدتُ في 22 أكتوبر 2026 بالمغرب وشُخّصتُ بضمور العضلات الشوكي من النوع الأول (SMA Type 1). اقرؤوا قصتي، وتفحّصوا وثائقي الطبية وعرض السعر الصيدلي الموثّق (167,156 درهم مغربي)، وساعدوني في سباق مع الزمن.",
+      ogTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان (SMA Type 1)",
       ogDescription:
-        "الرضيعة رزان أكدي (مواليد 22 أكتوبر 2026، المغرب) مصابة بضمور العضلات الشوكي من النوع الأول (SMA Type 1). تفحّصوا الوثائق الطبية الموثّقة وشاركوا نداءها الإنساني.",
+        "الرضيعة رزان (مواليد 22 أكتوبر 2026، المغرب) مصابة بضمور العضلات الشوكي من النوع الأول (SMA Type 1). تفحّصوا الوثائق الطبية الموثّقة وادعموا حملة العلاج العاجل (167,156 درهم مغربي).",
       ogLocale: "ar_MA",
-      twitterTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان أكدي (SMA Type 1)",
+      twitterTitle: "مرحباً أيها العالم، — ادعموا الرضيعة رزان (SMA Type 1)",
       twitterDescription:
-        "الرضيعة رزان أكدي (مواليد 22 أكتوبر 2026، المغرب) مصابة بضمور العضلات الشوكي SMA Type 1. اقرؤوا قصتها وتفحّصوا الوثائق الطبية الموثّقة وشاركوا حملتها.",
+        "الرضيعة رزان (مواليد 22 أكتوبر 2026، المغرب) مصابة بضمور العضلات الشوكي SMA Type 1. اقرؤوا قصتها وتفحّصوا الوثائق الطبية الموثّقة (هدف 167,156 درهم مغربي) وشاركوا حملتها.",
       shareUrl: SITE_URL + "/?lang=ar",
       whatsappMessage:
-        "مرحباً أيها العالم، أرجو قراءة النداء الإنساني الموثّق للرضيعة رزان أكدي (ضمور العضلات الشوكي SMA Type 1) والمساهمة في إيصال صوتها: " +
+        "مرحباً أيها العالم، أرجو قراءة النداء الإنساني الموثّق للرضيعة رزان (ضمور العضلات الشوكي SMA Type 1 — الهدف: 167,156 درهم مغربي) والمساهمة في إيصال صوتها: " +
         SITE_URL +
         "/?lang=ar",
       copiedLabel: "تم نسخ الرابط!",
@@ -303,7 +320,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       text: {
         skipLink: "الانتقال إلى المحتوى الرئيسي",
-        brandName: "رزان أكدي",
+        brandName: "رزان",
         navVoice: "صوتي",
         navTreatment: "العلاج",
         navDocuments: "الوثائق الطبية",
@@ -312,7 +329,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         heroEyebrow: "نداء إنساني موثّق · المغرب",
         heroTitle: "مرحباً أيها العالم،",
         heroSubtitle:
-          "اسمي رزان أكدي. وُلدتُ في 22 أكتوبر 2026 بالمغرب. هذا صوتي يناديكم طلباً للمساعدة في سباق مع الزمن.",
+          "اسمي رزان. وُلدتُ في 22 أكتوبر 2026 بالمغرب. هذا صوتي يناديكم طلباً للمساعدة في سباق مع الزمن.",
         primaryCta: "ادعم حملتي على Kiwi Collecte",
         secondaryCta: "تصفّح الوثائق الطبية",
         heroCaption:
@@ -342,6 +359,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         specFollowupLabel: "المتابعة البيولوجية",
         specCenterLabel: "المركز الطبي الواصف",
         specCenterVal: "مصلحة طب الأطفال، المركز الاستشفائي الجامعي طنجة - تطوان - الحسيمة",
+        specBudgetLabel: "عرض السعر الصيدلي الموثّق (الهدف)",
         careHeading: "خطة الرعاية متعددة التخصصات",
         care1Title: "العلاج الطبيعي الحركي",
         care2Title: "طب العظام والمفاصل",
@@ -356,7 +374,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         docsKicker: "الوثائق الطبية الموثّقة",
         docsHeading: "وثائق طبية مفتوحة لشفافية وثقة كاملة",
         docsIntro:
-          "كل معلومة في هذه الصفحة مدعومة بتحاليل مخبرية رسمية ووصفات استشفائية وتقارير طبية صادرة بالمغرب في ديسمبر 2026. اضغطوا على أي وثيقة لمعاينتها بملء الشاشة وتكبيرها.",
+          "كل معلومة في هذه الصفحة مدعومة بتحاليل مخبرية رسمية ووصفات استشفائية وتقارير طبية وعرض سعر صيدلي موثّق (167,156 درهم مغربي) صادرة بالمغرب في ديسمبر 2026. اضغطوا على أي وثيقة لمعاينتها بملء الشاشة وتكبيرها.",
         docZoomPill: "وثيقة موثّقة · اضغط للتكبير",
         supportKicker: "شارك وادعم",
         supportHeading: "كل مشاركة توصل صوت رزان إلى قلوب رحيمة",
@@ -364,9 +382,9 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         whatsappBtn: "مشاركة عبر واتساب",
         copyLinkBtn: "نسخ الرابط",
         directLinkLabel: "الرابط المباشر:",
-        footerTitle: "مرحباً أيها العالم — من أجل الرضيعة رزان أكدي",
+        footerTitle: "مرحباً أيها العالم — من أجل الرضيعة رزان",
         footerNote:
-          "نُشرت هذه الصفحة بكرامة وخصوصية: استُخدمت صورة تمثيلية مولّدة بالذكاء الاصطناعي بدل الصور الشخصية لحماية خصوصية رزان؛ كما جرى إخفاء الرموز الشريطية وأرقام الملفات وأرقام الهواتف الخاصة في جميع الوثائق الطبية. تُعرض هذه السجلات للشفافية الإنسانية فقط ولا تُغني عن الاستشارة الطبية.",
+          "نُشرت هذه الصفحة بكرامة وخصوصية: استُخدمت صورة تمثيلية مولّدة بالذكاء الاصطناعي بدل الصور الشخصية لحماية خصوصية رزان؛ كما جرى طمس اللقب العائلي والرموز الشريطية وأرقام الملفات وأرقام الهواتف الخاصة في جميع الوثائق. تُعرض هذه السجلات للشفافية الإنسانية فقط ولا تُغني عن الاستشارة الطبية.",
         stickyCta: "ادعم رزان على Kiwi Collecte",
         qrTitle: "امسحوا أو شاركوا رمز الحملة الرسمي لرزان",
         qrCaption:
@@ -379,15 +397,15 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       html: {
         ctaStatusNote:
-          'الحملة الرسمية معتمدة ومفتوحة الآن للتبرع على <bdi class="ltr-isolate" dir="ltr">Kiwi Collecte</bdi> &mdash; الهدف: <strong><bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi></strong>. يُفتح الرابط بأمان في نافذة جديدة.',
-        qrBadge: 'الحملة مفتوحة الآن &middot; <bdi class="ltr-isolate" dir="ltr">400,000 MAD</bdi>',
+          'الحملة الرسمية معتمدة ومفتوحة الآن للتبرع على <bdi class="ltr-isolate" dir="ltr">Kiwi Collecte</bdi> &mdash; الهدف: <strong><bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi> (167,156 درهم مغربي)</strong>. يُفتح الرابط بأمان في نافذة جديدة.',
+        qrBadge: 'الحملة مفتوحة الآن &middot; <bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi>',
         factDiagValue: 'ضمور العضلات الشوكي <bdi class="ltr-isolate" dir="ltr">(SMA Type 1)</bdi>',
         voiceP1:
           'في ديسمبر 2026، أكّدت الفحوصات الجينية بالمغرب إصابتي بمرض <strong>ضمور العضلات الشوكي من النوع الأول <bdi class="ltr-isolate" dir="ltr">(SMA Type 1)</bdi></strong> &mdash; وهو مرض وراثي عصبي عضلي نادر وشديد ناتج عن حذف متماثل الزيجوت للإكسون 7 في جين <em><bdi class="ltr-isolate" dir="ltr">SMN1</bdi></em> <bdi class="ltr-isolate" dir="ltr">(0+0)</bdi>، مع وجود نسختين من جين <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em> <bdi class="ltr-isolate" dir="ltr">(1+1)</bdi>. ومن دون كمية كافية من بروتين <bdi class="ltr-isolate" dir="ltr">SMN</bdi> الحيوي، تضعف الخلايا العصبية الحركية المسؤولة عن الحركة والبلع والتنفّس تدريجياً ولا يمكن تعويض ما يُفقد منها.',
         voiceP2:
           'التدخّل الطبي المبكّر هو أهم ما أحتاجه الآن. فكل أسبوع يمر من دون علاج معدِّل للمرض يعرّضني لفقدان لا رجعة فيه للخلايا العصبية الحركية. وقد دوّن أطباء الأطفال في طنجة بوضوح في ملفي أن <strong>بدء العلاج عاجل نظراً للتشخيص المبكّر ولنوع المرض <bdi class="ltr-isolate" dir="ltr">SMA Type 1</bdi></strong>.',
         voiceSignoff:
-          "بكل امتنان وأمل،<br><strong>رزان أكدي</strong> <span>&mdash; بلسان والديّ، المغرب</span>",
+          "بكل امتنان وأمل،<br><strong>رزان</strong> <span>&mdash; بلسان والديّ، المغرب</span>",
         therapyTitle: 'محلول ريسديبلام الفموي — <bdi class="ltr-isolate" dir="ltr">Risdiplam (Evrysdi)</bdi>',
         therapySummary:
           'شراب فموي يومي معدِّل للمرض يساعد الجسم على إنتاج المزيد من بروتين <bdi class="ltr-isolate" dir="ltr">SMN</bdi> الوظيفي انطلاقاً من الجين الاحتياطي <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em>، مما يدعم بقاء الخلايا العصبية الحركية لدى الرضّع المصابين بـ <bdi class="ltr-isolate" dir="ltr">SMA Type 1</bdi>.',
@@ -400,6 +418,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           'حذف الإكسون 7 لجين <bdi class="ltr-isolate" dir="ltr">SMN1 (0+0)</bdi> &middot; نسختان من <bdi class="ltr-isolate" dir="ltr">SMN2 (1+1)</bdi>',
         specFollowupVal:
           'مراقبة دورية لأنزيم <bdi class="ltr-isolate" dir="ltr">CPK</bdi> وأنزيمات الكبد (مستوى <bdi class="ltr-isolate" dir="ltr">CK</bdi> الأساسي: <bdi class="ltr-isolate" dir="ltr">166 UI/L</bdi>)',
+        specBudgetVal:
+          '<strong><bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi> (167,156 درهم مغربي)</strong> &mdash; قارورتان من <bdi class="ltr-isolate" dir="ltr">Evrysdi 0.75 mg/mL</bdi> (<bdi class="ltr-isolate" dir="ltr">83,578 MAD</bdi> للقارورة، صيدلية زمزم بطنجة، 31 ديسمبر 2026 &middot; <a href="#documents">اطّلع على عرض السعر الرسمي</a>)',
         careIntro:
           'إلى جانب دواء <bdi class="ltr-isolate" dir="ltr">Risdiplam (Evrysdi)</bdi>، يحدّد ملف المرض المزمن الرسمي <bdi class="ltr-isolate" dir="ltr">(ALD)</bdi> أربع ركائز متخصّصة أساسية لحماية حركة رزان ووضعيتها وتنفّسها ونموّها:',
         care1Desc:
@@ -407,7 +427,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
         disclaimerText:
           "<strong>تنويه الشفافية الطبية:</strong> تُعرض الملخّصات والوثائق الطبية في هذه الصفحة حصرياً لأغراض التحقق الإنساني والشفافية أمام المتبرّعين، ولا تُعدّ استشارة طبية ولا تغني عن تشخيص أو توجيهات الأطباء المختصين.",
         privacyBannerCopy:
-          "<strong>تنويه الخصوصية والتحقق:</strong> جرى إخفاء الرموز الشريطية وأرقام الملفات والمراجع وأرقام الهواتف الخاصة حمايةً لخصوصية الرضيعة رزان، بينما بقيت أسماء المؤسسات الطبية والتواريخ وتوقيعات وأختام الأطباء والتشخيصات ظاهرة بالكامل لأغراض التحقق.",
+          "<strong>تنويه الخصوصية والتحقق:</strong> جرى طمس اللقب العائلي للرضيعة والرموز الشريطية وأرقام الملفات والمراجع وأرقام الهواتف الخاصة بشكل كامل حمايةً لخصوصيتها (مع الإبقاء على الاسم الأول «رزان» فقط)، بينما بقيت أسماء المؤسسات الطبية والتواريخ وتفاصيل عرض السعر الصيدلي وتوقيعات وأختام الأطباء والتشخيصات ظاهرة بالكامل لأغراض التحقق.",
         supportCopy:
           'حتى وإن لم تتمكنوا من المساهمة المالية حالياً، فإن مشاركة <strong><bdi dir="ltr">akdirazan.com</bdi></strong> مع صديق أو مجموعة عائلية أو مجتمع قد توصل صوت رزان إلى من يستطيع مساعدتها على بدء العلاج في الوقت المناسب.',
         footerMeta:
@@ -415,14 +435,14 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
       },
 
       aria: {
-        brandAria: "الصفحة الرئيسية لنداء الرضيعة رزان أكدي الإنساني",
+        brandAria: "الصفحة الرئيسية لنداء الرضيعة رزان الإنساني",
         navAria: "التنقّل الرئيسي",
         langSwitcherAria: "تبديل اللغة",
         heroFactsAria: "أبرز المعطيات الطبية الموثّقة",
         disclaimerAria: "تنويه الشفافية الطبية",
         privacyBannerAria: "تنويه حماية الخصوصية في الوثائق الطبية",
         stickyBarAria: "إجراءات سريعة لدعم الحملة",
-        whatsappAria: "مشاركة نداء الرضيعة رزان أكدي عبر واتساب",
+        whatsappAria: "مشاركة نداء الرضيعة رزان عبر واتساب",
         qrCloseAria: "إغلاق إشعار رمز الاستجابة السريعة",
         lbToolbarAria: "أدوات تكبير الوثيقة والتنقّل بينها",
         lbZoomOut: "تصغير",
@@ -445,24 +465,38 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
 
       alt: {
         heroImageAlt:
-          "صورة تمثيلية مولّدة بالذكاء الاصطناعي لرضيعة مستلقية بهدوء مع يد أحد والديها برفق على كتفها، اختيرت لتمثيل الرضيعة رزان أكدي وحماية خصوصيتها خلال حملة علاج ضمور العضلات الشوكي",
+          "صورة تمثيلية مولّدة بالذكاء الاصطناعي لرضيعة مستلقية بهدوء مع يد أحد والديها برفق على كتفها، اختيرت لتمثيل الرضيعة رزان وحماية خصوصيتها خلال حملة علاج ضمور العضلات الشوكي",
         qrImgAlt:
-          "رمز الاستجابة السريعة الرسمي لحملة الرضيعة رزان أكدي على Kiwi Collecte المؤدي إلى https://www.kiwicollecte.ma/--gpr43c"
+          "رمز الاستجابة السريعة الرسمي لحملة الرضيعة رزان على Kiwi Collecte المؤدي إلى https://www.kiwicollecte.ma/--gpr43c"
       },
 
       docs: [
+        {
+          tag: "عرض سعر رسمي · 167,156 درهم",
+          date: "31 ديسمبر 2026",
+          cardTitle: "عرض السعر الصيدلي لدواء Evrysdi (طنجة)",
+          org: "صيدلية زمزم · د. نوفل بنعياد",
+          descHtml:
+            'عرض سعر صيدلي مختوم (<bdi class="ltr-isolate" dir="ltr">Devis N&deg;251019</bdi>) لقارورتين من <bdi class="ltr-isolate" dir="ltr">Evrysdi 0.75 mg/mL</bdi> بسعر <bdi class="ltr-isolate" dir="ltr">83,578 MAD</bdi> للواحدة &mdash; المجموع: <strong><bdi class="ltr-isolate" dir="ltr">167,156 MAD</bdi> (167,156 درهم مغربي)</strong>.',
+          lbTitle: "عرض السعر الصيدلي الرسمي (167,156 درهم مغربي) — طنجة",
+          lbMeta: "صيدلية زمزم · د. نوفل بنعياد · 31 ديسمبر 2026",
+          lbSummary:
+            "عرض سعر رسمي ومختوم (Devis N°251019) باسم الرضيعة رزان بتاريخ 31 ديسمبر 2026 صادر عن صيدلية زمزم بطنجة لتوفير قارورتين من دواء Evrysdi 0.75 mg/mL بسعر 83,578.00 درهم للقارورة، بإجمالي 167,156.00 درهم مغربي (167,156 MAD).",
+          alt: "عرض سعر صيدلي رسمي رقم 251019 من صيدلية زمزم بطنجة بتاريخ 31 ديسمبر 2026 لقارورتين من Evrysdi 0.75 mg/mL بإجمالي 167,156 درهم مغربي للرضيعة رزان مع طمس اللقب العائلي",
+          ariaLabel: "معاينة بالحجم الكامل: عرض السعر الصيدلي الرسمي (167,156 درهم مغربي) — طنجة"
+        },
         {
           tag: "تحليل جيني",
           date: "9 ديسمبر 2026",
           cardTitle: "التأكيد الجيني الوطني (الدار البيضاء)",
           org: "المختبر الوطني محمد السادس للتحاليل الطبية · أ. إلهام الرتبي",
           descHtml:
-            'يؤكّد حذفاً متماثل الزيجوت للإكسون 7 في جين <em><bdi class="ltr-isolate" dir="ltr">SMN1</bdi></em> <bdi class="ltr-isolate" dir="ltr">(0+0)</bdi> ونسختين من <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em> <bdi class="ltr-isolate" dir="ltr">(1+1)</bdi> للرضيعة رزان أكدي (تاريخ الميلاد <bdi class="ltr-isolate" dir="ltr">22/10/2026</bdi>).',
+            'يؤكّد حذفاً متماثل الزيجوت للإكسون 7 في جين <em><bdi class="ltr-isolate" dir="ltr">SMN1</bdi></em> <bdi class="ltr-isolate" dir="ltr">(0+0)</bdi> ونسختين من <em><bdi class="ltr-isolate" dir="ltr">SMN2</bdi></em> <bdi class="ltr-isolate" dir="ltr">(1+1)</bdi> للرضيعة رزان (تاريخ الميلاد <bdi class="ltr-isolate" dir="ltr">22/10/2026</bdi>).',
           lbTitle: "تقرير التأكيد الجيني الوطني — الدار البيضاء",
           lbMeta: "المختبر الوطني محمد السادس للتحاليل الطبية · 9 ديسمبر 2026",
           lbSummary:
             "تقرير جيني يؤكّد الحذف المتماثل للإكسون 7 في جين SMN1 (0+0) مع نسختين من جين SMN2 (1+1)، وهو ما يتوافق مع ضمور العضلات الشوكي الطفولي. موقّع من البروفيسورة إلهام الرتبي، أخصائية الوراثة الطبية.",
-          alt: "تقرير جيني من المختبر الوطني محمد السادس بالدار البيضاء يؤكد حذف الإكسون 7 لجين SMN1 ونسختين من SMN2 للرضيعة رزان أكدي مع إخفاء الرمز الشريطي ورقم الملف",
+          alt: "تقرير جيني من المختبر الوطني محمد السادس بالدار البيضاء يؤكد حذف الإكسون 7 لجين SMN1 ونسختين من SMN2 للرضيعة رزان مع طمس اللقب العائلي وإخفاء الرمز الشريطي ورقم الملف",
           ariaLabel: "معاينة بالحجم الكامل: تقرير التأكيد الجيني الوطني — الدار البيضاء"
         },
         {
@@ -476,7 +510,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbMeta: "مختبر الفداء للتحاليل الطبية · 11 ديسمبر 2026",
           lbSummary:
             "تقرير وراثة جزيئية مُصادق عليه يسجّل حذف الإكسون 7 لجين SMN1 (0+0) مع نسختين من SMN2 (1+1)، بوصفة د. سلمى الغساسي ومصادقة د. فداء بنجبور.",
-          alt: "تقرير وراثة طبية من مختبر الفداء بتطوان يؤكد ضمور العضلات الشوكي الطفولي للرضيعة رزان أكدي مع إخفاء الرمز الشريطي ورقم الملف",
+          alt: "تقرير وراثة طبية من مختبر الفداء بتطوان يؤكد ضمور العضلات الشوكي الطفولي للرضيعة رزان مع طمس اللقب العائلي وإخفاء الرمز الشريطي ورقم الملف",
           ariaLabel: "معاينة بالحجم الكامل: التقرير الجيني المخبري الجهوي — تطوان"
         },
         {
@@ -503,8 +537,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbTitle: "الوصفة الطبية الرسمية لدواء Risdiplam (Evrysdi) — طنجة",
           lbMeta: "مستشفى الأم والطفل، المركز الاستشفائي الجامعي طنجة · 14 ديسمبر 2026",
           lbSummary:
-            "وصفة استشفائية للرضيعة رزان أكدي (الوزن 4.200 kg، العمر شهران): شراب ريسديبلام الفموي (Evrysdi) بجرعة 0.2 mg/kg/day (0.83 mg/day = 1.1 mL/day)، بمعدل 64 جرعة لكل قارورة عند هذا الوزن، كعلاج متجدّد مدى الحياة.",
-          alt: "وصفة طبية من مستشفى الأم والطفل بالمركز الاستشفائي الجامعي طنجة بتاريخ 14 ديسمبر 2026 تصف شراب Risdiplam Evrysdi للرضيعة رزان أكدي بوزن 4.2 كغ",
+            "وصفة استشفائية للرضيعة رزان (الوزن 4.200 kg، العمر شهران): شراب ريسديبلام الفموي (Evrysdi) بجرعة 0.2 mg/kg/day (0.83 mg/day = 1.1 mL/day)، بمعدل 64 جرعة لكل قارورة عند هذا الوزن، كعلاج متجدّد مدى الحياة.",
+          alt: "وصفة طبية من مستشفى الأم والطفل بالمركز الاستشفائي الجامعي طنجة بتاريخ 14 ديسمبر 2026 تصف شراب Risdiplam Evrysdi للرضيعة رزان بوزن 4.2 كغ مع طمس اللقب العائلي",
           ariaLabel: "معاينة بالحجم الكامل: الوصفة الطبية لدواء Risdiplam (Evrysdi) — طنجة"
         },
         {
@@ -531,8 +565,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbTitle: "تقرير تحليل الكرياتين كيناز (CK) البيوكيميائي — طنجة",
           lbMeta: "مختبر العلمي للتحاليل الطبية · 7 ديسمبر 2026",
           lbSummary:
-            "تقرير كيمياء دم للرضيعة رزان أكدي (تاريخ الميلاد 22-10-2026) يظهر أنزيم الكرياتين كيناز CK عند 166 UI/L (ضمن المجال المرجعي الطبيعي <301 UI/L)، بوصفة د. كوثر خباش ومصادقة د. مريم العلمي.",
-          alt: "تقرير تحليل الكرياتين كيناز من مختبر العلمي بطنجة بتاريخ 7 ديسمبر 2026 يظهر 166 UI/L للرضيعة رزان أكدي مع إخفاء الرقم المرجعي والرمز الشريطي",
+            "تقرير كيمياء دم للرضيعة رزان (تاريخ الميلاد 22-10-2026) يظهر أنزيم الكرياتين كيناز CK عند 166 UI/L (ضمن المجال المرجعي الطبيعي <301 UI/L)، بوصفة د. كوثر خباش ومصادقة د. مريم العلمي.",
+          alt: "تقرير تحليل الكرياتين كيناز من مختبر العلمي بطنجة بتاريخ 7 ديسمبر 2026 يظهر 166 UI/L للرضيعة رزان مع طمس اللقب العائلي وإخفاء الرقم المرجعي والرمز الشريطي",
           ariaLabel: "معاينة بالحجم الكامل: تقرير تحليل الكرياتين كيناز CK — طنجة"
         },
         {
@@ -545,8 +579,8 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
           lbTitle: "طلب الفحص المخبري التشخيصي الأولي — طنجة",
           lbMeta: "مصحة الشمال الدولية · 5 ديسمبر 2026",
           lbSummary:
-            "وصفة طلب فحص مخبري أولي مؤرّخة في 5 ديسمبر 2026 بطنجة للرضيعة رزان أكدي لإجراء تحليل CPK ضمن التقييم المبكّر، مختومة وموقّعة من الفريق الطبي والمختبر.",
-          alt: "وصفة طلب تحليل مخبري من مصحة الشمال الدولية بطنجة بتاريخ 5 ديسمبر 2026 تطلب تحليل CPK للرضيعة رزان أكدي مع إخفاء رقم الطلب المرجعي",
+            "وصفة طلب فحص مخبري أولي مؤرّخة في 5 ديسمبر 2026 بطنجة للرضيعة رزان لإجراء تحليل CPK ضمن التقييم المبكّر، مختومة وموقّعة من الفريق الطبي والمختبر.",
+          alt: "وصفة طلب تحليل مخبري من مصحة الشمال الدولية بطنجة بتاريخ 5 ديسمبر 2026 تطلب تحليل CPK للرضيعة رزان مع طمس اللقب العائلي وإخفاء رقم الطلب المرجعي",
           ariaLabel: "معاينة بالحجم الكامل: طلب الفحص المخبري الأولي — طنجة"
         }
       ]
@@ -1182,7 +1216,7 @@ const KIWI_COLLECTE_URL = "https://www.kiwicollecte.ma/--gpr43c";
       }
     });
 
-    // Update all 7 verified medical document cards + lightbox datasets
+    // Update all 8 verified medical & budget document cards + lightbox datasets
     docTriggers.forEach(function (trigger, idx) {
       const docData = dict.docs[idx];
       if (!docData) return;
